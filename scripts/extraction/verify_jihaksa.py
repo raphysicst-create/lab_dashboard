@@ -26,7 +26,7 @@ def write_json(path, value):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path, default=DEFAULT_OUTPUT)
-    parser.add_argument('--source-dir', type=Path, default=Path('C:/Users/USER/Desktop/maintain/textbook_wiki/raw'))
+    parser.add_argument('--source-dir', type=Path, default=Path('D:/workspace/projects/textbook_wiki/raw'))
     args = parser.parse_args()
     errors, warnings, books, rows = [], [], [], []
     original = ROOT / 'science_experiment_supplies.json'
