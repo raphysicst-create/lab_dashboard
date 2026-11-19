@@ -51,10 +51,19 @@ async function checkSample(page, data, idByName, sample, viewport) {
     const expected = entry.links.map(link => link.url);
     check(`${tag}: 바로 받기 링크 ${expected.length}개 일치`, JSON.stringify(direct.map(l => l.href)) === JSON.stringify(expected),
       direct.map(l => l.text).join(', '));
-    check(`${tag}: 링크에 업체명·언어`, direct.every((l, i) => l.text === `${entry.links[i].supplier} · ${entry.links[i].language}`));
-    const referenceRows = section.locator('.msds-links li').filter({ hasText: '안전보건공단' });
-    check(`${tag}: 안전보건공단은 참고용 표시`, await referenceRows.count() > 0
-      && await referenceRows.locator('.msds-tag').allInnerTexts().then(t => t.every(x => x === '참고용')));
+    check(`${tag}: 링크에 업체명·언어`, direct.length === entry.links.length
+      && direct.every((l, i) => l.text === `${entry.links[i].supplier} · ${entry.links[i].language}`));
+    // 빈 목록의 every()는 참이므로 개수를 따로 맞춘다: 공단 줄마다 보이는 "참고용" 하나, 업체 줄에는 없음.
+    const linkRows = section.locator('.msds-links li');
+    const expectedReference = entry.links.filter(link => link.reference).length;
+    const referenceRows = linkRows.filter({ hasText: '안전보건공단' });
+    const tags = referenceRows.locator('.msds-tag:visible');
+    check(`${tag}: 안전보건공단은 참고용 표시`, expectedReference > 0
+      && await referenceRows.count() === expectedReference
+      && await tags.count() === expectedReference
+      && (await tags.allInnerTexts()).every(text => text === '참고용')
+      && await linkRows.locator('.msds-tag').count() === expectedReference,
+      `공단 ${await referenceRows.count()}줄 · 표시 ${await tags.count()}`);
   } else {
     check(`${tag}: 바로 받기 링크 없음 안내`, direct.length === 0
       && (await section.locator('.msds-direct').innerText()).includes('병 라벨의 업체로 찾으세요'));
@@ -82,7 +91,7 @@ async function checkSample(page, data, idByName, sample, viewport) {
   const all = await linkFacts(section.locator('a'));
   check(`${tag}: 모든 링크 새 탭·noopener noreferrer`, all.length > 0 && all.every(l => l.target === '_blank'
     && l.rel.split(/\s+/).includes('noopener') && l.rel.split(/\s+/).includes('noreferrer')), `${all.length}개`);
-  check(`${tag}: 링크는 외부 주소만(파일 재게시 없음)`, all.every(l => /^https?:\/\//.test(l.href) && !l.href.startsWith(base)));
+  check(`${tag}: 링크는 외부 주소만(파일 재게시 없음)`, all.length > 0 && all.every(l => /^https?:\/\//.test(l.href) && !l.href.startsWith(base)));
   const text = await section.innerText();
   check(`${tag}: 제외 업체·내부 낱말 없음`, FORBIDDEN.every(word => !text.includes(word) && all.every(l => !l.href.includes(word))));
 
