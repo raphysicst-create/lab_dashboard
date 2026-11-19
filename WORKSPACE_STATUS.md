@@ -96,6 +96,8 @@
 
 - 저장소: https://github.com/raphysicst-create/lab_dashboard
 - 사이트: https://raphysicst-create.github.io/lab_dashboard/
+- **공개 방식(2026-11-19 사용자 결정 "방법 1")**: 로컬 `main`에는 임무 기록·조사 원자료·검사 스크립트가 쌓이고 GitHub에는 올리지 않는다. 공개할 때는 `origin/main` 위에 `site/dist`만 담은 커밋을 만들어 올린다: `git worktree add -b publish-<날짜> <임시 폴더> origin/main` → `git -C <임시 폴더> checkout main -- site/dist` → 커밋 → `git push origin publish-<날짜>:main` → 임시 폴더·가지 삭제. 그래서 로컬 `main`과 `origin/main`은 갈라져 있는 것이 정상이다. 로컬 `main`을 그대로 push하지 않는다.
+- 2026-11-19 공개: `851d058` 약품 화면 "MSDS 받는 곳" 칸(site/dist 6개 파일). 공개 파일 6개를 로컬 커밋과 해시로 대조해 모두 같음.
 - 전체 작업을 보존하기 위해 저장소 구조를 로컬 프로젝트와 동일하게 `site/dist` 중심으로 정리했습니다. 루트 `.github/workflows/deploy-pages.yml`은 `site/dist`만 배포합니다. 루트의 이전 `dist` 사본은 중복을 없애기 위해 정리했습니다.
 - 현재 사용자 결정에 따라 원자료·원문 추출·기존 화면 기록은 로컬에만 보존한다. 공개 GitHub에는 사이트 코드·공개용 데이터·독립 작성한 탐구 설명과 그림·최신 검증 결과를 포함한다. 과거 공개 백업 요청은 이 결정으로 변경되었다.
 - 삭제 전 독립 작성본 배포: `07fdfaa2e685a6ccd75e58745a98847a2d08666b`. 2026-11-05 [GitHub Pages 실행 41975437385](https://github.com/raphysicst-create/lab_dashboard/actions/runs/41975437385) 성공. 공개 파일 162개 SHA-256 일치, 검색→상세 1,276개(과정 확인 1,267개·미확인 9개), 새 그림 147개 디코딩·실제 표시 크기, 대표 3개 활동의 1440/390/320px 화면과 그림 확대 검증 통과. 페이지·요청·HTTP 오류 0건. 기존 그림 151개 공개 사이트 URL은 모두 HTTP 404다. [배포 결과](output/validation/independent-20261105/public/deployment.json), [전수 검증](output/validation/independent-20261105/public/public-release-report.json), [PC 화면](output/validation/independent-20261105/public/desktop-refraction-detail.png), [모바일 화면](output/validation/independent-20261105/public/refraction-390.png).
