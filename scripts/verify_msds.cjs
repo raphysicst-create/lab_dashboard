@@ -38,13 +38,28 @@ async function linkFacts(locator) {
   })));
 }
 
+// 주소·문구가 맞아도 숨겨져 있으면 교사가 못 본다. 요소마다 화면에 보이는지(크기 > 0,
+// display·visibility·opacity) 세고, 기대 개수와 모두 보이는 개수가 같아야 참이다(0개도 거짓).
+async function shownCount(locator) {
+  return locator.evaluateAll(elements => elements.filter(element => {
+    const box = element.getBoundingClientRect();
+    return box.width > 0 && box.height > 0
+      && element.checkVisibility({ checkOpacity: true, checkVisibilityCSS: true });
+  }).length);
+}
+
+async function allShown(locator, expected) {
+  return expected > 0 && await locator.count() === expected && await shownCount(locator) === expected;
+}
+
 async function checkSample(page, data, idByName, sample, viewport) {
   const tag = `${viewport.label} ${sample.name}`;
   await openChemical(page, sample.name);
   const section = page.locator('#msds-section');
   const entry = data.chemicals[idByName.get(sample.name)];
   check(`${tag}: 칸 제목·안내 한 줄`, await section.locator('h3').innerText() === 'MSDS 받는 곳'
-    && (await section.locator('.msds-lead').innerText()).includes('비치하세요'));
+    && (await section.locator('.msds-lead').innerText()).includes('비치하세요')
+    && await allShown(section.locator('h3, .msds-lead'), 2));
 
   const direct = await linkFacts(section.locator('.msds-links a'));
   if (sample.kind === 'direct') {
@@ -53,6 +68,8 @@ async function checkSample(page, data, idByName, sample, viewport) {
       direct.map(l => l.text).join(', '));
     check(`${tag}: 링크에 업체명·언어`, direct.length === entry.links.length
       && direct.every((l, i) => l.text === `${entry.links[i].supplier} · ${entry.links[i].language}`));
+    check(`${tag}: 바로 받기 링크가 화면에 보임`, await allShown(section.locator('.msds-links a'), entry.links.length),
+      `${await shownCount(section.locator('.msds-links a'))}/${entry.links.length}`);
     // 빈 목록의 every()는 참이므로 개수를 따로 맞춘다: 공단 줄마다 보이는 "참고용" 하나, 업체 줄에는 없음.
     const linkRows = section.locator('.msds-links li');
     const expectedReference = entry.links.filter(link => link.reference).length;
@@ -69,7 +86,8 @@ async function checkSample(page, data, idByName, sample, viewport) {
       && (await section.locator('.msds-direct').innerText()).includes('병 라벨의 업체로 찾으세요'));
     const reference = await linkFacts(section.locator('.msds-reference a'));
     check(`${tag}: 공단 검색 참고용 링크`, reference.length === 1 && reference[0].href === data.reference.url
-      && (await section.locator('.msds-reference .msds-tag').innerText()) === '참고용');
+      && (await section.locator('.msds-reference .msds-tag').innerText()) === '참고용'
+      && await allShown(section.locator('.msds-reference a, .msds-reference .msds-tag'), 2));
   }
 
   const rows = section.locator('.msds-supplier');
@@ -80,6 +98,13 @@ async function checkSample(page, data, idByName, sample, viewport) {
   check(`${tag}: 업체 줄마다 안내 한 줄`, JSON.stringify(lines) === JSON.stringify(data.suppliers.map(s => s.line)));
   const opens = await linkFacts(rows.locator('.msds-open a'));
   check(`${tag}: 업체 화면 링크`, JSON.stringify(opens.map(l => l.href)) === JSON.stringify(data.suppliers.map(s => s.places[0].url)));
+  const shown = {};
+  for (const [name, selector] of [['업체명', '.msds-supplier-name strong'], ['안내 한 줄', '.msds-line'],
+    ['업체 화면 링크', '.msds-open a'], ['받는 순서 열기', 'summary']]) {
+    shown[name] = await shownCount(rows.locator(selector));
+  }
+  check(`${tag}: 업체 줄(업체명·안내·링크·펼치기)이 화면에 보임`,
+    Object.values(shown).every(count => count === EXPECTED_SUPPLIERS), JSON.stringify(shown));
   const stepsHidden = await rows.first().locator('.msds-steps').first().isVisible() === false;
   for (const summary of await rows.locator('summary').all()) await summary.click();
   const stepCount = await rows.locator('.msds-steps li:visible').count();
