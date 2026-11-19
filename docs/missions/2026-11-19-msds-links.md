@@ -32,6 +32,7 @@
   - 고침(검수자 제안 그대로): `scripts/msds_sources.py`에 `Pacer`·`polite_request` — 자동 리디렉션을 끄고 3xx Location을 직접 따라가며 매 요청 전 호스트별 대기, method·headers(Range) 유지. `fetch`와 `check_msds_links.request`가 이것을 씀. 제안 2("네트워크 없는 회귀 검사")대로 `scripts/test_msds_redirects.py`(127.0.0.1 가짜 서버) 추가.
   - 확인: `py -3 scripts/test_msds_redirects.py` → "Ran 4 tests … OK", exit=0. 빌더 재생성 결과는 R2와 링크 동일("same links as R2: True"). 새 전체 실행 `py -3 scripts/check_msds_links.py` → "상태별 개수: 확인됨 142 · 공공만 9 · 해당 없음 26 · 미확인 0 (합계 177)", "링크 확인 496개 · 통과 496 · 실패 0", exit=0 (13:15:48~13:19:49, tmp/check_run4.log).
   - R2 결과(같은 날 13:04~13:07, tmp/check_run3.log): 496/496·exit=0, 보고서 수 고유 URL 기준(PDF 232·HTML 138·octet-stream 126)으로 정정.
+  - 커밋 16b3c6a(산출물 9개 파일, push 없음). site/ 변경 없음.
 
 ## 결정
 - 조사 업체 = 대정화금·삼전순약공업·덕산약품공업 + 안전보건공단. "대중화학금속"은 대정화금 영문명(Daejung Chemicals & Metals)과 같은 회사로 보고 따로 찾지 않음 · 웹 검색 2회에서 별도 회사가 안 나옴 · 되돌리기: 업체 추가 시 build_msds_links.py SUPPLIERS에 한 줄.
