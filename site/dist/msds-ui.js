@@ -5,7 +5,7 @@
 // 검증: node scripts/verify_msds.cjs (정적 서버 127.0.0.1:4173 필요)
 
 const DATA_URL = './data/msds.json?v=msds-20261119';
-const LEAD = '학교가 산 제품의 제조사 MSDS를 받아 비치하세요. 병 라벨에 적힌 업체의 자료를 받습니다.';
+const LEAD = '병 라벨에 적힌 업체의 MSDS를 받습니다.'; // 11-19 사용자: "비치하세요" 문장 빼기(11-05 MSDS 비치 줄글 삭제와 같은 취지)
 let dataLoad;
 
 function node(tag, text, className) {
@@ -55,7 +55,7 @@ function directLinks(entry, data, openChemical, names) {
     if (links.every(link => link.reference)) {
       wrap.append(node('p', '업체 MSDS 바로 받기 링크는 찾지 못했습니다. 아래에서 병 라벨의 업체로 찾으세요.', 'help'));
     } else if (links.some(link => link.reference)) {
-      wrap.append(node('p', '안전보건공단 자료는 참고용입니다. 비치는 업체 MSDS로 합니다.', 'help'));
+      wrap.append(node('p', '안전보건공단 자료는 참고용입니다.', 'help'));
     }
     return wrap;
   }

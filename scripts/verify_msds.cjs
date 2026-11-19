@@ -58,7 +58,8 @@ async function checkSample(page, data, idByName, sample, viewport) {
   const section = page.locator('#msds-section');
   const entry = data.chemicals[idByName.get(sample.name)];
   check(`${tag}: 칸 제목·안내 한 줄`, await section.locator('h3').innerText() === 'MSDS 받는 곳'
-    && (await section.locator('.msds-lead').innerText()).includes('비치하세요')
+    && (await section.locator('.msds-lead').innerText()).includes('병 라벨에 적힌 업체')
+    && !(await section.innerText()).includes('비치하세요')
     && await allShown(section.locator('h3, .msds-lead'), 2));
 
   const direct = await linkFacts(section.locator('.msds-links a'));
