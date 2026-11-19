@@ -1,0 +1,109 @@
+{
+ "_설명": "학교 납품 업체 MSDS를 약품별 고정 링크가 아니라 묶음·게시판으로 받을 수 있는 곳. 근거: docs/msds/msds-suppliers-recheck2-2026-11-19.md. 만들기·검사: scripts/supplier_resources.py",
+ "resources": [
+  {
+   "supplier": "한양상사",
+   "url": "https://www.srs7909.co.kr/board/bd_view.html?boardid=bd_notice&bdtype=data&bdNo=82",
+   "kind": "유통사 자료실",
+   "format": "zip",
+   "where": "사이언쌤(srs7909.co.kr) 자료실 글 '한양 MSDS 자료입니다'(관리자), 첨부 한양MSDS.zip 12,889,849 bytes, PDF 44개",
+   "posted_at": "2017-09-20",
+   "note": "날짜는 PDF 16절 '최종 개정일자'. 공급자 칸 44개 모두 업체명 한양상사·전화 02-762-1105(주소 표기는 '익선동 103' 28개, '삼일대로30길 49(익선동)' 16개). 묽힌 용액 MSDS만 있는 약품(과산화 수소·수산화 나트륨·염산·황산·질산 은·메틸렌 블루·메틸 오렌지, 함유량 10%인 빙초산 → 아세트산, 9%인 암모니아수)과 암모늄 백반(177종 백반은 칼륨 백반)은 covers에 넣지 않음.",
+   "newest_revision": "2016-02-05",
+   "oldest_revision": "2014-01-13",
+   "covers": [
+    "CHEM-17990d6176173b7a",
+    "CHEM-4164f87511bd9f28",
+    "CHEM-5214b7b05ab24b9e",
+    "CHEM-5e5972e83037d551",
+    "CHEM-615009c04bbf8525",
+    "CHEM-6e678dbfea75a889",
+    "CHEM-77ab8ce9b2c1b72a",
+    "CHEM-7fea2a8a4be3fbeb",
+    "CHEM-9b931d55037f91d4",
+    "CHEM-b39c1ed675dffd74",
+    "CHEM-b77c4b17c53d694d",
+    "CHEM-bb13abf09be681e3",
+    "CHEM-c1d516c6b243b8cc",
+    "CHEM-ccb78a968c6e3718",
+    "CHEM-dd49f835c02c1ab4",
+    "CHEM-dfd314ebc9199a7e",
+    "CHEM-e07e706e52afe799",
+    "CHEM-ec1c5813d468b878",
+    "CHEM-f4830ef80197733c",
+    "CHEM-fbd61fdc7d31fd2d",
+    "CHEM-fe7c9961c118f5bb"
+   ],
+   "files": 44,
+   "covers_names": [
+    "글리세린",
+    "나프탈렌",
+    "메탄올",
+    "붕산",
+    "석회수",
+    "수단(III) 용액",
+    "숯",
+    "시트르산",
+    "아세톤",
+    "아이오딘 용액",
+    "아이오딘화 칼륨",
+    "에탄올",
+    "이산화 망가니스",
+    "전분",
+    "철 가루",
+    "탄산 칼슘",
+    "탄산수소 나트륨",
+    "페놀프탈레인 용액",
+    "한천",
+    "활성탄",
+    "황산 구리(II)"
+   ],
+   "checked_at": "2026-11-19T16:01:04+09:00",
+   "http_status": 200
+  },
+  {
+   "supplier": "한양상사",
+   "url": "https://miraes.co.kr/board/free/list.html?board_no=7&search_key=subject&search=%ED%95%9C%EC%96%91%EC%83%81%EC%82%AC",
+   "kind": "유통사 자료실",
+   "format": "게시판",
+   "where": "미래과학(miraes.co.kr) 자료실 제목 검색 '한양상사': 첫 쪽 15건(글 번호 121~107, 2025-07-22), 약품별 글·첨부 PDF",
+   "posted_at": "2025-07-22",
+   "note": "첫 쪽만 봄: 다음 쪽(page=)과 첨부 받기(/exec/front/)는 robots.txt가 막아 요청하지 않음. 그래서 개정일은 확인 불가, covers는 첫 쪽 제목 중 같은 물질 2종뿐(나머지 13건은 묽힌 용액·제빵소다용액).",
+   "newest_revision": null,
+   "oldest_revision": null,
+   "covers": [
+    "CHEM-615009c04bbf8525",
+    "CHEM-dd49f835c02c1ab4"
+   ],
+   "covers_names": [
+    "탄산수소 나트륨",
+    "페놀프탈레인 용액"
+   ],
+   "checked_at": "2026-11-19T16:01:04+09:00",
+   "http_status": 200
+  },
+  {
+   "supplier": "태진상사",
+   "url": "https://sciencemall.kr/board/msds%EC%9E%90%EB%A3%8C%EC%8B%A4/7/",
+   "kind": "유통사 자료실",
+   "format": "게시판",
+   "where": "태진상사 사이언스몰 'MSDS자료실'(태진상사제품 MSDS자료실): 첫 쪽 15건(글 번호 380~366, 작성자 박용진), 약품별 글·첨부 PDF",
+   "posted_at": "2026-10-12",
+   "note": "첫 쪽만 봄: 다음 쪽(page=)과 첨부 받기(/exec/front/)는 robots.txt가 막아 요청하지 않음. 글 번호로 보아 약 380건. 개정일 확인 불가. covers는 첫 쪽 제목 중 같은 물질 3종뿐(대리석 조각[471-34-1]은 제품이 달라 탄산 칼슘에 넣지 않음).",
+   "newest_revision": null,
+   "oldest_revision": null,
+   "covers": [
+    "CHEM-6b3f374e1f67751c",
+    "CHEM-6c2f72da756ef889",
+    "CHEM-f9d6af249efc20a6"
+   ],
+   "covers_names": [
+    "싸이오사이안산 칼륨",
+    "요소",
+    "헥세인"
+   ],
+   "checked_at": "2026-11-19T16:01:05+09:00",
+   "http_status": 200
+  }
+ ]
+}
