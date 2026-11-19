@@ -2,7 +2,7 @@
 
 무엇을: 177건 모두 status가 넷(확인됨·공공만·해당 없음·미확인) 중 하나이고 빈 칸이 없는지 보고,
   확인됨·공공만 약품의 링크마다 HEAD(안 되면 Range 0-2047 GET)로 응답 헤더만 본다: 상태 코드와 Content-Type,
-  그리고 application/octet-stream이면 Content-Disposition의 파일 이름이 .pdf인지(대정화금은 파일이 없을 때도
+  그리고 application/octet-stream·file/unknown이면 Content-Disposition의 파일 이름이 .pdf인지(대정화금은 파일이 없을 때도
   200 octet-stream에 filename=""을 준다). 본문은 읽지 않고 PDF를 저장하지 않는다.
   같은 호스트 요청 사이는 msds_sources.REQUEST_DELAY_SECONDS(1.2초) 이상 쉬고(3xx로 가는 요청도),
   호스트를 번갈아 부른다. 리디렉션 처리와 간격은 py -3 scripts/test_msds_redirects.py로 시험한다.
@@ -37,7 +37,9 @@ LINKED_STATUSES = ("확인됨", "공공만")
 LINK_FIELDS = ("supplier", "url", "kind")
 KINDS = ("제조사", "공공")
 DEFAULT_MAX_SECONDS = 540  # Bash 한 번 10분 제한 안쪽
-OK_TYPES = ("application/pdf", "application/octet-stream", "text/html")
+OK_TYPES = ("application/pdf", "application/octet-stream", "file/unknown", "text/html")
+# 이름 없는 이진 파일 형식: 첨부 파일 이름이 .pdf여야 통과(삼현제약 자료실은 file/unknown을 준다)
+ATTACHMENT_TYPES = ("application/octet-stream", "file/unknown")
 KST = timezone(timedelta(hours=9))
 
 
@@ -121,7 +123,7 @@ def check_link(url: str, pacer: Pacer) -> dict:
             status, ctype, disposition = 0, f"GET 오류: {error}", ""
     kind = ctype.split(";")[0].strip().lower()
     ok = 200 <= status < 300 and kind in OK_TYPES
-    if kind == "application/octet-stream":
+    if kind in ATTACHMENT_TYPES:
         ok = ok and attachment_is_pdf(disposition)
     return {"checked_at": now(), "http_status": status, "content_type": ctype,
             "content_disposition": disposition, "ok": ok}

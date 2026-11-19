@@ -3,6 +3,7 @@
 무엇을: output/msds/cas_candidates.json의 CAS 후보를 안전보건공단 MSDS에서 찾아
   물질명·이명이 사이트 약품명과 맞는지 확인하고(cas_source = 공단 상세 화면),
   같은 CAS로 국내 시약사(대정화금·삼전순약·덕산약품) MSDS 바로 받기 링크를 찾는다.
+  검색 API가 없는 업체(삼현제약 자료실)는 output/msds/extra_supplier_links.json에 손으로 대조한 링크를 붙인다.
 어떻게: 조회 결과는 tmp/msds_cache/에 캐시하므로 끊겨도 다시 돌리면 이어진다.
   py -3 scripts/build_msds_links.py --fetch kosha     # 출처별로 따로(동시에) 돌릴 수 있다
   py -3 scripts/build_msds_links.py --fetch daejung   # samchun, duksan 도 같다
@@ -28,6 +29,7 @@ CANDIDATES = ROOT / "output/msds/cas_candidates.json"
 OUTPUT = ROOT / "output/msds/msds_links.json"
 CHECK_STATE = ROOT / "tmp/msds_check_state.json"  # check_msds_links.py가 쓰는 링크 검사 결과
 KNOWN_DEAD = ROOT / "output/msds/known_dead_links.json"  # 한 번이라도 죽었던 링크(빌드마다 쌓임)
+EXTRA = ROOT / "output/msds/extra_supplier_links.json"  # 업체 자료실에서 손으로 대조한 링크(삼현제약)
 DEAD: set[str] = set()
 
 # 표준액·적정액·지시약·묽힌 용액·촉매는 그 시약의 MSDS가 아니므로 고르지 않는다.
@@ -189,7 +191,15 @@ def load_inputs() -> tuple[list[dict], dict, dict]:
     MANUAL.update(candidates.get("manual", {}))
     HYDRATES.update({k: v for k, v in candidates.get("hydrate_cas", {}).items() if not k.startswith("_")})
     SOLD_AS_SOLUTION.update({k: v for k, v in candidates.get("sold_as_solution", {}).items() if not k.startswith("_")})
+    for extra in json.loads(EXTRA.read_text(encoding="utf-8"))["links"] if EXTRA.exists() else []:
+        if extra["name"] not in names:
+            sys.exit(f"extra_supplier_links.json의 약품 이름이 목록에 없다: {extra['name']}")
+        EXTRA_LINKS.setdefault(extra["name"], []).append(extra)
     return chemicals, candidates["cas"], candidates["na"]
+
+
+# 검색 API가 없는 업체 자료실에서 부서장이 손으로 대조한 링크(output/msds/extra_supplier_links.json).
+EXTRA_LINKS: dict[str, list[dict]] = {}
 
 
 # 업체가 수화물로만 파는 시약의 수화물 CAS(cas_candidates.json "hydrate_cas").
@@ -295,6 +305,9 @@ def build_record(chemical: dict, cas_map: dict, na_map: dict) -> dict:
         if chosen:
             product = chosen["product"] if product_cas == cas else f"{chosen['product']} (수화물 CAS {product_cas})"
             record["links"].append(link(label, chosen["url"], "제조사", lang, product))
+    for extra in EXTRA_LINKS.get(name, []):
+        if extra["url"] not in DEAD:
+            record["links"].append(link(extra["supplier"], extra["url"], "제조사", extra["lang"], extra["product"]))
     if detail:
         record["links"].append(link("안전보건공단", detail["url"], "공공", "ko", detail["title"], detail["revised"]))
     makers = [l["supplier"] for l in record["links"] if l["kind"] == "제조사"]

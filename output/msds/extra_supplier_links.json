@@ -1,0 +1,86 @@
+{
+ "_설명": "부서장이 업체 자료실에서 찾은 MSDS 바로 받기 링크(업체 검색 API가 없어 손으로 대조). build_msds_links.py가 같은 이름 약품에 제조사 링크로 붙인다. 근거: docs/msds/msds-suppliers-recheck-2026-11-19.md",
+ "links": [
+  {
+   "name": "백반",
+   "supplier": "삼현제약",
+   "url": "https://www.samhyunpharm.co.kr/board/download.php?board=Y&bo_table=msds&file_name=b_file_1793328038iya07t045w.pdf&o_file_name=010.%20%EB%AA%85%EB%B0%98_msds%20%283%29.pdf",
+   "lang": "ko",
+   "product": "명반 MSDS (삼현제약 자료실)",
+   "source_page": "https://www.samhyunpharm.co.kr/board/board.php?bo_table=msds&idx=65",
+   "match": "자료실 글 제목 '명반 MSDS' → 백반 · 관용명(명반=백반, 황산알루미늄칼륨) · PDF 내용은 열지 않음(브리프: 상태만)"
+  },
+  {
+   "name": "탄산수소 나트륨",
+   "supplier": "삼현제약",
+   "url": "https://www.samhyunpharm.co.kr/board/download.php?board=Y&bo_table=msds&file_name=b_file_1793327936h5yvx5xn12.pdf&o_file_name=011.%20%EC%A4%91%EC%A1%B0_msds.pdf",
+   "lang": "ko",
+   "product": "중조 MSDS (삼현제약 자료실)",
+   "source_page": "https://www.samhyunpharm.co.kr/board/board.php?bo_table=msds&idx=63",
+   "match": "자료실 글 제목 '중조 MSDS' → 탄산수소 나트륨 · 관용명(중조=탄산수소나트륨) · PDF 내용은 열지 않음(브리프: 상태만)"
+  },
+  {
+   "name": "황",
+   "supplier": "삼현제약",
+   "url": "https://www.samhyunpharm.co.kr/board/download.php?board=Y&bo_table=msds&file_name=b_file_179332792231nq9cus8a.pdf&o_file_name=012.%20%EC%9C%A0%ED%99%A9_msds%20%281%29.pdf",
+   "lang": "ko",
+   "product": "유황 MSDS (삼현제약 자료실)",
+   "source_page": "https://www.samhyunpharm.co.kr/board/board.php?bo_table=msds&idx=62",
+   "match": "자료실 글 제목 '유황 MSDS' → 황 · 관용명(유황=황) · PDF 내용은 열지 않음(브리프: 상태만)"
+  },
+  {
+   "name": "붕산 나트륨",
+   "supplier": "삼현제약",
+   "url": "https://www.samhyunpharm.co.kr/board/download.php?board=Y&bo_table=msds&file_name=b_file_1793327904tvyi5fgbo6.pdf&o_file_name=013.%20%EB%B6%95%EC%82%AC_msds%20%281%29.pdf",
+   "lang": "ko",
+   "product": "붕사 MSDS (삼현제약 자료실)",
+   "source_page": "https://www.samhyunpharm.co.kr/board/board.php?bo_table=msds&idx=61",
+   "match": "자료실 글 제목 '붕사 MSDS' → 붕산 나트륨 · 관용명(붕사=사붕산나트륨, 이 데이터의 SYNONYMS와 같음) · PDF 내용은 열지 않음(브리프: 상태만)"
+  },
+  {
+   "name": "붕산",
+   "supplier": "삼현제약",
+   "url": "https://www.samhyunpharm.co.kr/board/download.php?board=Y&bo_table=msds&file_name=b_file_17933278804h1it3733i.pdf&o_file_name=014.%20%EB%B6%95%EC%82%B0_msds%20%281%29.pdf",
+   "lang": "ko",
+   "product": "붕산 MSDS (삼현제약 자료실)",
+   "source_page": "https://www.samhyunpharm.co.kr/board/board.php?bo_table=msds&idx=60",
+   "match": "자료실 글 제목 '붕산 MSDS' → 붕산 · 이름 그대로 · PDF 내용은 열지 않음(브리프: 상태만)"
+  },
+  {
+   "name": "염산",
+   "supplier": "삼현제약",
+   "url": "https://www.samhyunpharm.co.kr/board/download.php?board=Y&bo_table=msds&file_name=b_file_1793327863oemqg42gic.pdf&o_file_name=015.%20%EC%97%BC%EC%82%B0_msds%20%281%29.pdf",
+   "lang": "ko",
+   "product": "염산 MSDS (삼현제약 자료실)",
+   "source_page": "https://www.samhyunpharm.co.kr/board/board.php?bo_table=msds&idx=59",
+   "match": "자료실 글 제목 '염산 MSDS' → 염산 · 이름 그대로 · PDF 내용은 열지 않음(브리프: 상태만)"
+  },
+  {
+   "name": "아세톤",
+   "supplier": "삼현제약",
+   "url": "https://www.samhyunpharm.co.kr/board/download.php?board=Y&bo_table=msds&file_name=b_file_1793327843nvehkabp7b.pdf&o_file_name=005.%20%EC%95%84%EC%84%B8%ED%86%A4_msds%20%282%29.pdf",
+   "lang": "ko",
+   "product": "아세톤 MSDS (삼현제약 자료실)",
+   "source_page": "https://www.samhyunpharm.co.kr/board/board.php?bo_table=msds&idx=58",
+   "match": "자료실 글 제목 '아세톤 MSDS' → 아세톤 · 이름 그대로 · PDF 내용은 열지 않음(브리프: 상태만)"
+  },
+  {
+   "name": "메탄올",
+   "supplier": "삼현제약",
+   "url": "https://www.samhyunpharm.co.kr/board/download.php?board=Y&bo_table=msds&file_name=b_file_1793327820j483azxqnr.pdf&o_file_name=016.%20%EB%A9%94%ED%8B%B8%EC%95%8C%EC%BD%9C_msds%20%281%29.pdf",
+   "lang": "ko",
+   "product": "메틸알콜 MSDS (삼현제약 자료실)",
+   "source_page": "https://www.samhyunpharm.co.kr/board/board.php?bo_table=msds&idx=57",
+   "match": "자료실 글 제목 '메틸알콜 MSDS' → 메탄올 · 관용명(메틸알콜=메탄올) · PDF 내용은 열지 않음(브리프: 상태만)"
+  },
+  {
+   "name": "글리세린",
+   "supplier": "삼현제약",
+   "url": "https://www.samhyunpharm.co.kr/board/download.php?board=Y&bo_table=msds&file_name=b_file_1793327799k67wrh49cb.pdf&o_file_name=017.%20%EA%B8%80%EB%A6%AC%EC%84%B8%EB%A6%B0_msds.pdf",
+   "lang": "ko",
+   "product": "글리세린 MSDS (삼현제약 자료실)",
+   "source_page": "https://www.samhyunpharm.co.kr/board/board.php?bo_table=msds&idx=56",
+   "match": "자료실 글 제목 '글리세린 MSDS' → 글리세린 · 이름 그대로 · PDF 내용은 열지 않음(브리프: 상태만)"
+  }
+ ]
+}
