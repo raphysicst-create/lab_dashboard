@@ -1,0 +1,346 @@
+{
+ "_설명": "교사가 가진 약품 병의 업체(상표)만 보고 그 업체 MSDS를 받는 곳과 받는 순서. 약품별 링크(msds_links.json)의 보조가 아니라 이것이 주 안내다. 근거: docs/msds/msds-access-guide-2026-11-19.md. 원자료(Aside 실연 화면 글): docs/msds/walkthroughs/. 검사: py -3 scripts/check_supplier_access.py",
+ "checked_at": "2026-11-19",
+ "fallback": {
+  "name": "안전보건공단 MSDS 검색",
+  "url": "https://msds.kosha.or.kr/MSDSInfo/kcic/msdssearchMsds.do",
+  "note": "업체 MSDS를 못 찾을 때의 참고 자료. 공단 화면 스스로 '참고용, MSDS는 공급자에게서 받아야 한다'고 적는다(첫 MSDS 임무 근거). 이번 임무에서 다시 열지 않음."
+ },
+ "suppliers": [
+  {
+   "id": "daejung",
+   "supplier": "대정화금(주)",
+   "aliases": ["대정", "대정화금", "DAEJUNG", "DJ", "Daejung Chemicals & Metals"],
+   "role": "제조사",
+   "access": [
+    {
+     "url": "https://www.daejungchem.co.kr/",
+     "kind": "검색",
+     "steps": [
+      "대정화금 누리집(daejungchem.co.kr) 첫 화면을 엽니다.",
+      "가운데 검색 상자 위의 \"MSDS\" 탭을 누릅니다.",
+      "\"MSDS\" 탭의 검색 칸에 병 라벨의 CAS 번호(예: 7647-14-5)나 영문 이름을 넣고 \"Search\"를 누릅니다.",
+      "결과 위 \"DAEJUNG\"을 눌러 대정 제조 제품만 봅니다(JUNSEI·KANTO·WAKO는 대정이 파는 일본 제품).",
+      "병 라벨과 품명·등급·용량이 같은 줄의 \"SDS\"를 누릅니다.",
+      "\"파일다운로드 · 해당 파일을 저장하시겠습니까?\" 창에서 \"저장하기\"를 누르면 국문 PDF가 내려받아집니다."
+     ],
+     "language": "국문",
+     "login": "필요 없음(이번 실연: 검색·\"저장하기\" 창까지 로그인 없이. 받기 자체는 첫 MSDS 임무 HTTP 검사에서 로그인 없이 PDF 200)",
+     "latest_date": "확인 불가: 검색·SDS 화면에 날짜가 없음(날짜는 PDF 안 작성일자, 파일 이름에 개정 차수 예: Sodium chloride(7647-14-5)_R15.pdf — 첫 MSDS 임무 근거)",
+     "evidence": "저장하기"
+    },
+    {
+     "url": "https://www.daejungchem.co.kr/02_product/search/?TestType=ko&cNav=7&S_STR1=7647-14-5",
+     "kind": "검색",
+     "steps": [
+      "이 주소 끝의 CAS 번호(7647-14-5)를 병 라벨의 CAS로 바꿔 열면 위 3단계 결과 화면이 바로 나옵니다.",
+      "그다음은 위 4~6단계와 같습니다(\"DAEJUNG\" → \"SDS\" → \"저장하기\")."
+     ],
+     "language": "국문",
+     "login": "필요 없음(검색 결과 화면까지 로그인 없이 열림)",
+     "latest_date": "확인 불가: 위와 같음",
+     "evidence": "SDS"
+    }
+   ],
+   "cautions": [
+    "검색 결과에 대정이 유통하는 일본 제조사(JUNSEI·KANTO·WAKO) 제품도 섞여 나온다. 병 라벨 업체와 같은 줄을 고른다.",
+    "같은 CAS에 표준용액·묽힌 용액·등급별 제품이 여러 줄 나온다(염화 나트륨 DAEJUNG 20줄). 라벨의 품번(Catalog#)·등급·용량을 맞춘다.",
+    "PDF는 브라우저에서 열리지 않고 첨부 파일로 내려받아진다(첫 MSDS 임무: 응답 Content-Disposition attachment). 폰에서의 동작은 확인하지 않음."
+   ],
+   "site_line": "대정화금 병: 대정화금 누리집 \"MSDS\" 탭에 CAS를 넣고 \"SDS\" → \"저장하기\"(국문 PDF).",
+   "walkthrough_raw": "docs/msds/walkthroughs/daejung.md",
+   "checked_at": "2026-11-19"
+  },
+  {
+   "id": "duksan",
+   "supplier": "덕산약품공업(주)",
+   "aliases": ["덕산", "덕산약품", "DUKSAN", "Duksan Pure Chemicals"],
+   "role": "제조사",
+   "access": [
+    {
+     "url": "https://duksan.kr/page/03/msds.php",
+     "kind": "검색",
+     "steps": [
+      "덕산약품 누리집(duksan.kr) 첫 화면에서 \"(M)SDS\"를 누릅니다(위 메뉴 \"제품 정보\" → \"(M)SDS 검색\"과 같은 화면).",
+      "\"MSDS물질명, 상품명, CASno 로 검색\" 칸에 한글 이름(예: 염화나트륨)이나 CAS를 넣고 \"SEARCH\"를 누릅니다.",
+      "병 라벨과 제품명이 같은 줄의 \"인쇄\" 그림을 누르면 새 창에 국문 \"물질안전보건자료\"가 열립니다(팝업 차단을 풀어 둡니다).",
+      "새 창에서 브라우저 인쇄(Ctrl+P)로 대상을 \"PDF로 저장\"으로 골라 저장합니다. 검색 화면 위 \"PDF파일로 출력하는 방법\"에 덕산의 안내가 있습니다.",
+      "영문 PDF가 필요하면 같은 줄의 \"MSDS English PDF\"를 누릅니다."
+     ],
+     "language": "둘 다(국문: 팝업 화면, 영문: PDF)",
+     "login": "필요 없음(이번 실연: 국문 새 창 본문까지 로그인 없이 열림)",
+     "latest_date": "2026-10-23(영문 PDF 링크 끝 ?v=2026-10-23 16:59:02, 염화나트륨 줄). 국문 화면의 작성일은 확인 불가(팝업 앞부분만 읽음)",
+     "evidence": "회사명 : 덕산약품공업(주)"
+    },
+    {
+     "url": "https://duksan.kr/uploads/msds_eng/825e_Sodium%20Chloride.pdf",
+     "kind": "PDF",
+     "steps": [
+      "영문 PDF는 고정 주소입니다(예: 염화나트륨). 다른 약품은 위 검색 화면의 \"MSDS English PDF\"에서 엽니다."
+     ],
+     "language": "영문",
+     "login": "필요 없음(앞 임무·이번 주소 검사 HEAD 200 application/pdf)",
+     "latest_date": "2026-10-23(링크의 v= 값)",
+     "evidence": "MSDS English PDF"
+    }
+   ],
+   "cautions": [
+    "국문 MSDS는 \"인쇄\"를 누를 때마다 새 창(POST)으로 만들어져 주소를 저장하거나 공유할 수 없다. 교사가 매번 검색 → \"인쇄\"로 연다.",
+    "새 창은 \"인쇄\"를 누르고 몇 초 뒤에 열렸고, 그동안 검색 화면 읽기가 멈췄다(인쇄 창이 함께 뜨는 것으로 보이나 확인하지 못함). 팝업 차단이 켜져 있으면 새 창이 열리지 않을 수 있다.",
+    "MSDS 문의: 070-8858-9108 / jungiw@duksan.kr (검색 화면 문구)."
+   ],
+   "site_line": "덕산약품 병: 덕산 누리집 \"(M)SDS 검색\"에서 이름을 찾아 \"인쇄\" → 새 창 국문 MSDS를 PDF로 저장.",
+   "walkthrough_raw": "docs/msds/walkthroughs/duksan.md",
+   "checked_at": "2026-11-19"
+  },
+  {
+   "id": "samchun",
+   "supplier": "삼전순약공업(주)",
+   "aliases": ["삼전", "삼전순약", "삼전화학", "SAMCHUN", "Samchun Chemicals"],
+   "role": "제조사",
+   "access": [
+    {
+     "url": "http://www.samchun.com/kr/sub/product/msds.asp",
+     "kind": "검색",
+     "steps": [
+      "삼전순약 누리집(samchun.com) 국문 첫 화면에서 \"MSDS 검색\"을 누릅니다(위 메뉴 \"제품정보\" 안).",
+      "CAS로 찾으면 첫 칸 \"Cas Number\" 그대로, 한글 이름으로 찾으면 첫 칸을 \"제품명(한글)\"로 바꿉니다. 둘째 칸은 \"포함\"으로 둡니다.",
+      "검색어(예: 염화나트륨 또는 7647-14-5)를 넣고 \"SEARCH\"(또는 Enter)를 누릅니다.",
+      "결과 줄의 \"국문\" 열 PDF 그림을 누르면 국문 PDF가, \"영문\" 열을 누르면 영문 PDF가 열립니다."
+     ],
+     "language": "둘 다(국문·영문 PDF)",
+     "login": "필요 없음(이번 실연: 검색 결과의 PDF 링크까지 로그인 없이. PDF는 첫 MSDS 임무 링크 검사에서 로그인 없이 200)",
+     "latest_date": "확인 불가: 검색 화면에 날짜가 없고 PDF를 열지 않음(PDF 폴더 /upload/는 robots.txt가 자동 요청을 막아 검사기도 요청하지 않음)",
+     "evidence": "/upload/pdf/7647145(99.5percent).pdf"
+    }
+   ],
+   "cautions": [
+    "검색 화면 문구(그대로): \"본 MSDS 자료는 내부배포 및 사용만을 위해 복사가 가능하며 본 MSDS 자료의 일부 또는 전부를 복제하여 판매하거나 외부적 용도 사용을 위해 제 3자에게 판매 및 유출하는 행위는 저작권법에 의해 처벌받을 수 있음을 주의하시기 바랍니다.\" 학교 안 비치용 출력은 이 문구 안이지만, 공개 사이트에 이 안내·링크를 둘지는 사람 결정으로 남긴다.",
+    "PDF 폴더(/upload/)는 robots.txt가 검색 로봇에게 막아 두었다. 파일 주소를 사이트에 직접 걸지 말고 검색 화면으로 안내한다.",
+    "MSDS 문의: 031-668-0700 (검색 화면 문구)."
+   ],
+   "site_line": "삼전순약 병: 삼전 누리집 \"MSDS 검색\"에서 CAS·한글 이름으로 찾아 \"국문\" PDF(학교 안 비치용).",
+   "walkthrough_raw": "docs/msds/walkthroughs/samchun.md",
+   "checked_at": "2026-11-19"
+  },
+  {
+   "id": "samhyun",
+   "supplier": "(주)삼현제약",
+   "aliases": ["삼현", "삼현제약", "SAM-HYUN", "Samhyun Pharm"],
+   "role": "제조사",
+   "access": [
+    {
+     "url": "https://www.samhyunpharm.co.kr/board/board.php?bo_table=msds",
+     "kind": "자료실",
+     "steps": [
+      "삼현제약 누리집(samhyunpharm.co.kr)에서 위 \"메뉴\"를 열고 \"자료실(MSDS)\"을 누릅니다(또는 이 주소를 바로 엽니다).",
+      "목록에서 제품 글(명반·중조·유황·붕사·붕산·염산·아세톤·메틸알콜·글리세린 MSDS)을 누릅니다.",
+      "글 아래 첨부 파일 이름(예: \"014. 붕산_msds (1).pdf\")을 누르면 PDF가 내려받아집니다."
+     ],
+     "language": "국문",
+     "login": "필요 없음(이번 실연: 글·첨부 이름까지 로그인 없이. 첨부 받기는 앞 임무 HEAD 9개 모두 200)",
+     "latest_date": "2026-01-08(안내 글), 제품 글 9개 2026-01-06",
+     "evidence": "014. 붕산_msds (1).pdf"
+    },
+    {
+     "url": "https://www.samhyunpharm.co.kr/board/board.php?bo_table=msds&idx=66",
+     "kind": "글",
+     "steps": [
+      "소독용 에탄올·과산화수소수 같은 의약품·의약외품은 자료실에 없습니다. 이 안내 글을 읽고 적힌 메일(samhyunpharma@naver.com)로 요청합니다."
+     ],
+     "language": "국문",
+     "login": "필요 없음(안내 글이 로그인 없이 열림)",
+     "latest_date": "2026-01-08",
+     "evidence": "필요 시 요청 건에 한하여 제한적으로 제공"
+    }
+   ],
+   "cautions": [
+    "자료실에는 원료 9종 MSDS만 있다.",
+    "안내 글(2026-01-08): 의약품·의약외품·화장품·생활화학제품·살생물제품은 산업안전보건법 시행령상 MSDS 작성·제공 의무 대상이 아니어서 \"필요 시 요청 건에 한하여 제한적으로 제공\"한다."
+   ],
+   "site_line": "삼현제약 병: 삼현 누리집 \"자료실(MSDS)\" 글의 첨부 PDF. 소독용 에탄올 등 의약외품은 메일로 요청.",
+   "walkthrough_raw": "docs/msds/walkthroughs/samhyun.md",
+   "checked_at": "2026-11-19"
+  },
+  {
+   "id": "hanyang",
+   "supplier": "한양상사",
+   "aliases": ["한양", "한양상사", "HYC"],
+   "role": "유통사",
+   "access": [
+    {
+     "url": "https://www.kitlab.co.kr/board/view.php?&bdId=msds&sno=387",
+     "kind": "글",
+     "steps": [
+      "키트랩(kitlab.co.kr, 아람과학사) 첫 화면의 MSDS 자료실 배너를 눌러 \"MSDS자료실\"로 갑니다.",
+      "목록 위쪽 공지 10개 가운데 9번째 \"☞☞☞☞☞ 최종개정일자 2025. 07. 16.MSDS...\"(글 제목 \"…MSDS 자료모음 ☜☜☜☜☜\")를 누릅니다(그 위 8개는 \"2026년 MSDS번호 분류한 NEW MSDS\" 7개와 \"물질안전보건자료(MSDS)의_이해\").",
+      "첨부 \"한양상사MSDS-25.07.16(1).zip\" ~ \"(5).zip\" 다섯 개를 받아 압축을 풀고 병 이름의 PDF를 찾습니다."
+     ],
+     "language": "국문(글·파일 이름 기준, 파일 내용은 열지 않음)",
+     "login": "글·첨부 이름은 로그인 없이 보임. 받기에 로그인이 필요한지는 확인 안 함(첨부를 누르지 않음)",
+     "latest_date": "2025-07-16(글 제목·파일 이름의 최종개정일자. 글 등록일 2023-08-28)",
+     "evidence": "한양상사MSDS-25.07.16(1).zip"
+    },
+    {
+     "url": "https://miraes.co.kr/board/free/list.html?board_no=7&search_date=all&search_key=subject&search=%ED%95%9C%EC%96%91%EC%83%81%EC%82%AC",
+     "kind": "검색",
+     "steps": [
+      "미래과학(miraes.co.kr) 자료실 목록(board_no=7)을 엽니다.",
+      "아래 검색에서 기간 \"전체\", \"제목\", 검색어 \"한양상사\"를 넣고 \"찾기\"를 누릅니다(이 주소는 실연 결과 주소에서 값이 빈 board_sort와 쪽 번호 page=1을 뺀 것. 둘 다 robots.txt가 로봇에게 막는 꼴이라 검사기가 요청할 수 있게 뺐다).",
+      "\"물질안전보건자료(<약품>)-한양상사\" 글을 누르고 첨부파일 이름(예: \"묽은염산9%.pdf\")을 누릅니다."
+     ],
+     "language": "국문",
+     "login": "글·첨부 이름은 로그인 없이 보임. 받기에 로그인이 필요한지는 확인 안 함(첨부를 누르지 않음)",
+     "latest_date": "확인 불가: 이번 화면에 날짜 열이 없음(앞 임무 목록 HTML 근거 첫 쪽 15건 2025-07-22)",
+     "evidence": "묽은염산9%.pdf"
+    },
+    {
+     "url": "https://www.srs7909.co.kr/board/bd_view.html?boardid=bd_notice&bdtype=data&bdNo=82",
+     "kind": "글",
+     "steps": [
+      "사이언쌤(srs7909.co.kr) 자료실 글 \"한양 MSDS 자료입니다.\"를 엽니다.",
+      "첨부 \"한양MSDS.zip (12,889,849 bytes)\"를 받아 압축을 풉니다(PDF 44개)."
+     ],
+     "language": "국문",
+     "login": "글·첨부 이름은 로그인 없이 보임. 받기는 앞 임무에서 로그인 없이 zip 200(12,889,849바이트)",
+     "latest_date": "2017-09-20(글 등록일). 파일 최종 개정일 2014-01-13~2016-02-05(앞 임무 zip 대조)",
+     "evidence": "한양MSDS.zip (12,889,849 bytes)"
+    }
+   ],
+   "cautions": [
+    "한양상사 자체 누리집은 찾지 못했다(앞 임무 구글·웹 검색). 위 세 곳은 모두 학교 교구 쇼핑몰 자료실에 올라온 것이다.",
+    "사이언쌤 zip은 2014~2016년 판이다. 키트랩의 \"최종개정일자 2025. 07. 16\" 표기 묶음을 먼저 쓰고(파일 내용은 열지 않음. 키트랩에는 2026-06-12 등록 \"MSDS 4% 과망간산칼륨용액 한양상사\" 같은 개별 글도 있음), 둘 다 병 약품이 없거나 판이 오래됐으면 한양상사(02-762-1105, 앞 임무 zip PDF 공급자 칸)에 최신판을 요청한다. 옛 판을 안내에 넣을지는 사람 결정.",
+    "한양상사 PDF의 제조자 칸은 덕산약품·대정화금 등이다(앞 임무 zip 대조). 제조사 MSDS가 필요하면 그 제조사 안내도 함께 본다."
+   ],
+   "site_line": "한양상사(HYC) 병: 키트랩 MSDS자료실 공지 \"최종개정일자 2025.07.16\" 압축 파일 5개에서 찾기.",
+   "walkthrough_raw": "docs/msds/walkthroughs/hanyang.md (사이언쌤·미래과학), docs/msds/walkthroughs/kitlab.md 5번 화면(키트랩 2025-07-16 판)",
+   "checked_at": "2026-11-19"
+  },
+  {
+   "id": "taejin",
+   "supplier": "태진상사(사이언스몰)",
+   "aliases": ["태진", "태진상사", "사이언스몰", "sciencemall"],
+   "role": "유통사",
+   "access": [
+    {
+     "url": "https://sciencemall.kr/board/free/list.html?board_no=7",
+     "kind": "자료실",
+     "steps": [
+      "사이언스몰(sciencemall.kr) 첫 화면 위 메뉴 \"MSDS자료실\"을 누릅니다.",
+      "목록 아래 검색에서 기간 \"일주일\"을 \"전체\"로 바꾸고, \"제목\"을 고른 뒤 물질명(예: 요소)을 넣고 \"찾기\"를 누릅니다.",
+      "결과에서 약품 글(예: \"요소(Urea)[57-13-6] MSDS\")을 누릅니다.",
+      "\"첨부파일\"의 파일 이름(예: \"요소(태진)(260707).pdf\")을 누르면 로그인 없이 바로 내려받아집니다."
+     ],
+     "language": "국문",
+     "login": "필요 없음(첨부를 눌러 받기가 바로 시작되는 것까지 확인, 파일은 저장하지 않음)",
+     "latest_date": "2026-07-07(첨부 이름 260707). 목록 화면에는 날짜 열이 없음(앞 임무 HTML 근거 최신 글 2026-10-12)",
+     "evidence": "요소(태진)(260707).pdf"
+    },
+    {
+     "url": "https://sciencemall.kr/board/free/read.html?no=14877&board_no=7",
+     "kind": "글",
+     "steps": [
+      "사용자가 준 글(대리석 조각 MSDS)은 로그인 없이 열리고, 첨부 \"대리석(탄산칼슘)(260410).pdf\"가 보입니다."
+     ],
+     "language": "국문",
+     "login": "필요 없음(글과 첨부 이름이 로그인 없이 보임. 받기는 같은 자료실 1번 안내에서 확인)",
+     "latest_date": "2026-04-10(첨부 이름 260410)",
+     "evidence": "대리석(탄산칼슘)(260410).pdf"
+    }
+   ],
+   "cautions": [
+    "검색 기간 기본값이 \"일주일\"이라 바꾸지 않으면 결과가 거의 안 나온다.",
+    "한 글에 태진 자체 파일과 제조사 사본이 같이 있다(예: 요소 = \"요소(태진)(260707).pdf\", \"요소(대정)R10.pdf\", \"요소(삼전).pdf\"). 병 라벨 업체와 같은 파일을 고른다.",
+    "robots.txt는 목록 넘기기(page=)와 첨부 받기 경로(/exec/front/)를 검색 로봇에게 막는다. 사람이 누르는 것은 문제없고, 자동 수집만 하지 않는다."
+   ],
+   "site_line": "태진상사 병: 사이언스몰 \"MSDS자료실\"에서 기간 \"전체\"로 물질명 검색 → 글의 첨부 PDF.",
+   "walkthrough_raw": "docs/msds/walkthroughs/taejin.md",
+   "checked_at": "2026-11-19"
+  },
+  {
+   "id": "kueongin",
+   "supplier": "kueong in chemical(업체 미특정)",
+   "aliases": ["kueong in chemical", "경인화학(추정)", "KYUNG IN CHEMICAL(추정)"],
+   "role": "확인 불가: 업체를 특정하지 못함",
+   "access": [
+    {
+     "url": "확인 불가: 학교 시약 업체를 찾지 못함(구글 Aside 검색 이번 2회 + 앞 임무 4회. 나온 회사는 수처리제(대전 경인화학)·케이블·염료 회사뿐)",
+     "kind": "확인 불가(업체 미특정)",
+     "steps": [
+      "확인 불가: 받는 곳을 찾지 못했습니다. 병 라벨 사진(업체 이름·주소·전화가 보이게)이 있으면 다시 찾습니다.",
+      "그 전까지는 구입처(납품 업체)에 MSDS를 요청하고, 참고용으로 안전보건공단 MSDS 검색을 씁니다."
+     ],
+     "language": "확인 불가: 업체 미특정",
+     "login": "확인 불가: 업체 미특정",
+     "latest_date": "확인 불가: 업체 미특정",
+     "evidence": "주식회사 경인화학"
+    }
+   ],
+   "cautions": [
+    "\"kueong in\"은 \"경인(Kyung In)\"의 다른 로마자 표기로 보고 찾았다. 구글 1위 (주)경인화학(kyunginchemical.com, 대전 동구)은 청관제·수처리제 회사로 학교 시약 근거가 없다(앞 임무).",
+    "병 라벨 사진이 필요하다(사람에게 요청)."
+   ],
+   "site_line": "이 상표는 아직 MSDS 받는 곳을 못 찾았습니다. 구입처에 MSDS를 요청해 주세요.",
+   "walkthrough_raw": "docs/msds/walkthroughs/kueongin.md",
+   "checked_at": "2026-11-19"
+  },
+  {
+   "id": "kitlab",
+   "supplier": "아람과학사(키트랩)",
+   "aliases": ["키트랩", "kitlab", "아람과학사"],
+   "role": "유통사",
+   "access": [
+    {
+     "url": "https://www.kitlab.co.kr/board/list.php?bdId=msds",
+     "kind": "자료실",
+     "steps": [
+      "키트랩(kitlab.co.kr) 첫 화면의 MSDS 자료실 배너를 누릅니다(또는 이 주소).",
+      "목록 아래 검색 칸(\"제목\")에 물질명(예: 붕산)을 넣고 Enter를 누릅니다.",
+      "\"MSDS <물질> <영문>-<업체>\" 글 가운데 병 라벨 업체와 같은 글(예: \"MSDS 붕산 Boric Acid-한양상사\")을 누릅니다.",
+      "\"첨부파일\"의 파일 이름(예: \"붕산.pdf\")을 누릅니다."
+     ],
+     "language": "국문",
+     "login": "글·첨부 이름은 로그인 없이 보임. 받기에 로그인이 필요한지는 확인 안 함(첨부를 누르지 않음)",
+     "latest_date": "2026-11-04(목록 최신 글 \"5M 황산-Sulfuric acid…\")",
+     "evidence": "붕산.pdf"
+    }
+   ],
+   "cautions": [
+    "업체별로 글이 따로 있다(붕산: 덕산약품공업 2021-05-13, 태진상사 2018-07-17, 한양상사 2016-12-05). 글 날짜가 오래된 것은 업체 누리집의 최신판과 비교한다.",
+    "공지 \"최종개정일자 2025. 07. 16.MSDS 자료모음\"에 한양상사 묶음 zip 5개와 덕산·대정화금·삼전·태진 MSDS 사이트 주소가 함께 적혀 있다."
+   ],
+   "site_line": "키트랩에서 산 병: 키트랩 \"MSDS자료실\"에서 물질명 검색 → 같은 업체 글의 첨부 PDF.",
+   "walkthrough_raw": "docs/msds/walkthroughs/kitlab.md",
+   "checked_at": "2026-11-19"
+  },
+  {
+   "id": "miraes",
+   "supplier": "미래과학",
+   "aliases": ["미래과학", "miraes"],
+   "role": "유통사",
+   "access": [
+    {
+     "url": "https://miraes.co.kr/board/free/list.html?board_no=7",
+     "kind": "자료실",
+     "steps": [
+      "미래과학(miraes.co.kr) 자료실 목록을 엽니다(첫 화면 위 \"자료실\" 그림 버튼, 또는 이 주소).",
+      "아래 검색에서 기간 \"전체\", \"제목\"을 고르고 물질명이나 업체명(예: 한양상사)을 넣어 \"찾기\"를 누릅니다.",
+      "\"물질안전보건자료(<약품>)-<업체>\" 글을 누르고 첨부파일 이름을 누릅니다."
+     ],
+     "language": "국문",
+     "login": "글·첨부 이름은 로그인 없이 보임. 받기에 로그인이 필요한지는 확인 안 함(첨부를 누르지 않음)",
+     "latest_date": "확인 불가: 이번 화면에 날짜 열이 없음(앞 임무 HTML 근거 한양상사 글 2025-07-22)",
+     "evidence": "물질안전보건자료(묽은염산9%)-한양상사"
+    }
+   ],
+   "cautions": [
+    "글 제목 끝에 MSDS 업체가 붙는다(\"-한양상사\", \"-태진상사\"). 병 라벨 업체와 같은 글을 고른다.",
+    "첫 화면에서 자료실로 가는 버튼이 글자 없는 그림이라 찾기 어렵다. 주소로 안내한다.",
+    "robots.txt는 첨부 받기(/exec/front/)·목록 넘기기(page=)를 검색 로봇에게 막는다(앞 임무). 사람이 누르는 것은 문제없다."
+   ],
+   "site_line": "미래과학에서 산 병: 미래과학 자료실에서 기간 \"전체\"로 물질명 검색 → 글의 첨부 PDF.",
+   "walkthrough_raw": "docs/msds/walkthroughs/hanyang.md (B1~B4 화면)",
+   "checked_at": "2026-11-19"
+  }
+ ]
+}

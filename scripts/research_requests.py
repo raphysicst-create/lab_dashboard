@@ -38,6 +38,14 @@ EXTERNAL_KINDS = ("aside", "websearch")
 KST = timezone(timedelta(hours=9))
 
 
+def configure(cache_dir: Path, budget_total: int, budget_aside: int) -> None:
+    """다른 임무가 자기 기록 파일·예산으로 쓰게 바꾼다(기본값은 업체 재조사 2 임무의 것).
+    예: MSDS 받는 곳 안내 임무 = tmp/msds-access, 150, 50 (scripts/aside_walk.py, check_supplier_access.py)."""
+    global CACHE, LOG, ROBOTS_DIR, BUDGET_TOTAL, BUDGET_ASIDE
+    CACHE, BUDGET_TOTAL, BUDGET_ASIDE = cache_dir, budget_total, budget_aside
+    LOG, ROBOTS_DIR = CACHE / "request-log.jsonl", CACHE / "robots"
+
+
 def read_log() -> list[dict]:
     if not LOG.exists():
         return []

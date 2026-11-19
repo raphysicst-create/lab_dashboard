@@ -3,7 +3,8 @@
 무엇을: 예산 기록(research_requests.log_external) → `aside repl`에서 googleSearch.search(검색어, ko/kr, 10건) → JSON 저장.
   한글 검색어는 JS \\u 이스케이프로 넘긴다(Git Bash→aside.exe 인자에서 한글이 깨져 첫 검색이 헛돌았다).
   읽기만 한다: 로그인·가입·게시·문의 없음. 브라우저(Aside.exe)가 떠 있어야 한다.
-어떻게: py -3 scripts/aside_google.py <번호> "<검색어>"   → tmp/msds-cache/aside/<번호>.json
+어떻게: py -3 scripts/aside_google.py <번호> "<검색어>" [--access-guide]  → tmp/msds-cache/aside/<번호>.json
+  --access-guide: MSDS 받는 곳 안내 임무 기록·예산(tmp/msds-access, 150·50)으로 센다 → tmp/msds-access/aside/google-<번호>.json
 검증: 저장 파일의 query가 넣은 검색어와 같은지 출력한다.
 """
 from __future__ import annotations
@@ -13,7 +14,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from research_requests import CACHE, log_external
+import research_requests as rr
 
 ASIDE = "C:/Users/USER/AppData/Local/Aside/CLI/current/aside.exe"
 
@@ -21,9 +22,13 @@ ASIDE = "C:/Users/USER/AppData/Local/Aside/CLI/current/aside.exe"
 def main() -> int:
     sys.stdout.reconfigure(encoding="utf-8")
     number, query = sys.argv[1], sys.argv[2]
-    out = CACHE / "aside" / f"{number}.json"
+    if "--access-guide" in sys.argv[3:]:
+        rr.configure(rr.ROOT / "tmp/msds-access", 150, 50)
+        out = rr.CACHE / "aside" / f"google-{number}.json"
+    else:
+        out = rr.CACHE / "aside" / f"{number}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
-    log_external("aside", query, str(out.relative_to(CACHE.parents[1])).replace("\\", "/"))
+    rr.log_external("aside", query, str(out.relative_to(rr.ROOT)).replace("\\", "/"))
     q = json.dumps(query)  # ensure_ascii: 한글을 \uXXXX로
     var = f"g{number}"
     code = (f"const {var} = await googleSearch.search({q}, {{ limit: 10, language: 'ko', country: 'kr' }}); "

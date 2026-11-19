@@ -1,0 +1,74 @@
+{
+ "steps": [
+  {
+   "kind": "nav",
+   "action": "open https://www.samhyunpharm.co.kr/",
+   "url": "https://www.samhyunpharm.co.kr/",
+   "t": 1795074858246,
+   "text": null
+  },
+  {
+   "kind": "screen",
+   "label": "1 삼현제약 첫 화면",
+   "url": "https://www.samhyunpharm.co.kr/",
+   "title": "삼현제약",
+   "at": "2026-11-19T07:54:23.365Z",
+   "text": "본문 바로가기\nlogo\n메뉴\nWe make Trust.\n신뢰를 만듭니다.\n\n안전하고 우수한 품질의 제품으로 인간과 자연이 공존하는 삶을 추구합니다.\n\nWe make Trust.\n신뢰를 만듭니다.\n\n안전하고 우수한 품질의 제품으로 인간과 자연이 공존하는 삶을 추구합니다.\n\n01\n02\nDrug-Chem for\nhuman and life.\nProducts\n\n의약품\n\nMORE VIEW\n\n의약외품\n\nMORE VIEW\n\n화장품\n\nMORE VIEW\n\n생활화학제품\n\nMORE VIEW\n\n동물용 의약외품\n\nMORE VIEW\n\n식품첨가물\n\nMORE VIEW\nR&D Center\n\n지속적인 기술 개발과\n고객에게 맞는 연구 솔루션을\n제공하기위해 노력하겠습니다.\n\nWe strive for\nThe best quality.\n\n(주)삼현제약만의 핵심 기반 기술을 활용하여,\n최고의 연구인력을 바탕으로 신기술을 개발하고 있습니다.\n\n연구소 소개\n\n연구분야\n\n식약처 허가품목\n\nGMP\n\n원료의 구입부터 제조, 출하까지\n혁신적인 품질관리 시스템으로 우수한 제품을 제공합니다.\n\nMORE VIEW\nMORE VIEW\n\nOEM/ODM\n\n귀사의 제품을 차별화하고 성공 잠재력을 높이기 위해\n최적의 기술과 품질을 제공 합니다.\n\nMORE VIEW\nMORE VIEW\n\nNotice\nShopping mall\n\n안전하고 우수한 품질의 제품으로\n고객만족을 위해 최선을 다하고 있습니다.\n\nMORE VIEW\nMORE VIEW\n\nAddress.\n인천 강화군 강화대로967번길26\nTel.\n032-932-4532\nE-mail.\nsamhyun2014@naver.com\n\n(C) 2022. SAM-HYUN Pharma Inc. All right reserved."
+  },
+  {
+   "kind": "nav",
+   "action": "click 메뉴 \"자료실(MSDS)\"",
+   "url": "https://www.samhyunpharm.co.kr/board/board.php?bo_table=msds",
+   "t": 1795074863414,
+   "text": null
+  },
+  {
+   "kind": "screen",
+   "label": "2 자료실(MSDS) 목록",
+   "url": "https://www.samhyunpharm.co.kr/board/board.php?bo_table=msds",
+   "title": "삼현제약",
+   "at": "2026-11-19T07:54:23.896Z",
+   "text": "본문 바로가기\nlogo\n메뉴\n공지사항\n\n안전하고 우수한 품질의 제품으로 인간과 자연이 공존하는 삶을 추구합니다.\n\n공지사항\n자료실 (MSDS)\n자료실(MSDS)\n08\n2026.01\n의약품·의약외품 MSDS 자료 제공 관련 안내\n\n안녕하세요.당사 의약품 및 의약외품을 사용해 주셔서 진심으로 감사드립니다.각 제품(의약품/의약외품)에 대한 MSDS(물질안전보건자료) 자료 요청과 관련하여 아래와 같이 안내드립니다.산업안전보건법 시행령에 따라, 의..\n\n06\n2026.01\n명반 MSDS\n\n명반 MSDS\n\n06\n2026.01\n중조 MSDS\n\n중조 MSDS\n\n06\n2026.01\n유황 MSDS\n\n유황 MSDS\n\n06\n2026.01\n붕사 MSDS\n\n붕사 MSDS\n\n06\n2026.01\n붕산 MSDS\n\n붕산 MSDS\n\n06\n2026.01\n염산 MSDS\n\n염산 MSDS\n\n06\n2026.01\n아세톤 MSDS\n\n아세톤 MSDS\n\n06\n2026.01\n메틸알콜 MSDS\n\n메틸알콜 MSDS\n\n06\n2026.01\n글리세린 MSDS\n\n글리세린 MSDS\n\n  1  \nAddress.\n인천 강화군 강화대로967번길26\nTel.\n032-932-4532\nE-mail.\nsamhyun2014@naver.com\n\n(C) 2022. SAM-HYUN Pharma Inc. All right reserved."
+  },
+  {
+   "kind": "nav",
+   "action": "click 목록의 \"붕산\" 글",
+   "url": "https://www.samhyunpharm.co.kr/board/board.php?bo_table=msds&idx=60",
+   "t": 1795074865021,
+   "text": null
+  },
+  {
+   "kind": "screen",
+   "label": "3 붕산 글(첨부 파일 이름)",
+   "url": "https://www.samhyunpharm.co.kr/board/board.php?bo_table=msds&idx=60",
+   "title": "삼현제약",
+   "at": "2026-11-19T07:54:25.477Z",
+   "text": "본문 바로가기\nlogo\n메뉴\n공지사항\n\n안전하고 우수한 품질의 제품으로 인간과 자연이 공존하는 삶을 추구합니다.\n\n공지사항\n자료실 (MSDS)\n자료실(MSDS)\n붕산 MSDS\n2026-01-06\n\n붕산 MSDS\n\n014. 붕산_msds (1).pdf\nAddress.\n인천 강화군 강화대로967번길26\nTel.\n032-932-4532\nE-mail.\nsamhyun2014@naver.com\n\n(C) 2022. SAM-HYUN Pharma Inc. All right reserved."
+  },
+  {
+   "kind": "nav",
+   "action": "목록으로 돌아가 공지 \"의약품·의약외품 MSDS 자료 제공 관련 안내\" 클릭",
+   "url": "https://www.samhyunpharm.co.kr/board/board.php?bo_table=msds&idx=66",
+   "t": 1795074866621,
+   "text": null
+  },
+  {
+   "kind": "screen",
+   "label": "4 의약품·의약외품 MSDS 안내 글",
+   "url": "https://www.samhyunpharm.co.kr/board/board.php?bo_table=msds&idx=66",
+   "title": "삼현제약",
+   "at": "2026-11-19T07:54:27.227Z",
+   "text": "본문 바로가기\nlogo\n메뉴\n공지사항\n\n안전하고 우수한 품질의 제품으로 인간과 자연이 공존하는 삶을 추구합니다.\n\n공지사항\n자료실 (MSDS)\n자료실(MSDS)\n의약품·의약외품 MSDS 자료 제공 관련 안내\n2026-01-08\n\n안녕하세요.\n\n당사 의약품 및 의약외품을 사용해 주셔서 진심으로 감사드립니다.\n\n각 제품(의약품/의약외품)에 대한 MSDS(물질안전보건자료) 자료 요청과 관련하여 아래와 같이 안내드립니다.\n\n산업안전보건법 시행령에 따라, 의약품·의약외품은 MSDS 작성 및 제공 의무 대상에서 제외됨을 알려드립니다.\n\n \n\n· 의약품 및 의약외품\n\n· 화장품\n\n· 생활화학제품\n\n· 살생물제품(산업안전보건법 시행령 제86조 근거)\n\n\n\n\n이에 따라, 산업안전보건법상 당사는 MSDS 자료 제공을 의무적으로 수행하지 않으며,\n필요 시 요청 건에 한하여 제한적으로 제공하고 있습니다.\n\n \n\nMSDS 수신과 관련한 추가 문의사항은 아래 연락처로 문의하여 주시기 바랍니다.\n\n☎ samhyunpharma@naver.com\n\n감사합니다.\n\n12. 산업안전보건법 시행령(대통령령)(제35805호)(20251001).pdf\nAddress.\n인천 강화군 강화대로967번길26\nTel.\n032-932-4532\nE-mail.\nsamhyun2014@naver.com\n\n(C) 2022. SAM-HYUN Pharma Inc. All right reserved."
+  }
+ ],
+ "errors": [],
+ "notes": [
+  "MSDS·자료실 메뉴 링크: 자료실(MSDS) -> /board/board.php?bo_table=msds | 자료실(MSDS) -> /board/board.php?bo_table=msds | 자료실(MSDS) -> /board/board.php?bo_table=msds",
+  "고른 글: 06\n2026.01\n붕산 MSDS\n\n붕산 MSDS",
+  "첨부 링크: 014. 붕산_msds (1).pdf -> /board/download.php?board=Y&bo_table=msds&file_name=b_file_17933278804h1it3733i.pdf&o_file_name=014. 붕산_msds (1).pdf",
+  "알림창: 없음"
+ ],
+ "supplier": "samhyun",
+ "exit_code": 0,
+ "script": "scripts/walkthroughs/samhyun.js"
+}

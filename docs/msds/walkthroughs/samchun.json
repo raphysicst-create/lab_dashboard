@@ -1,0 +1,65 @@
+{
+ "steps": [
+  {
+   "kind": "nav",
+   "action": "open http://www.samchun.com/kr/index.asp",
+   "url": "http://www.samchun.com/kr/index.asp",
+   "t": 1795074822046,
+   "text": null
+  },
+  {
+   "kind": "screen",
+   "label": "1 삼전순약 첫 화면",
+   "url": "http://www.samchun.com/kr/index.asp",
+   "title": "SAMCHUN CHEMICALS",
+   "at": "2026-11-19T07:53:43.044Z",
+   "text": "bg\n유해화학물질 용도 등록\n로그인\n회원가입\n 카트\n세금계산서 발행\nKOR\nENG\n\n 전체서비스\n\n회사소개\n\n제품정보\n\n바이오\n\n중앙연구소\n\n맞춤서비스\n\n고객지원\n\n채용정보\n\n마이페이지\n\nLanguage\nMoving the\nWorld Together\n\n‘함께 움직이는 세상’을 꿈꾸며,\n21세기 화학산업의 리더 삼전화학(주)\n\n1\n2\n\n제품검색\n\nSEARCH\n\nMSDS\n\n바로가기 +\n\n시험성적서\n\n바로가기 +\nBanner Zone\nPrev\nNext\nStop\nNews & Press\nAll\n공지사항\n화학뉴스\n신제품소식\n\n공지사항\n\n소량 폐시약 및 폐액 처리방법 안내\n\n신제품\n\nUSP mAb 표준품 포트폴리오 안내\n\n신제품\n\nUSP Antidepressants Campaign 소개-2\n\n신제품\n\nUSP Antidepressants Campaign 소개-1\nProduct Area\n\n합성원료\n\n바이오\n\n식품첨가물\n\n기자재류\n\n시약\n\n원료의약품\n\n합성원료\n\n바이오\n\n식품첨가물\n\n기자재류\n\n시약\n\n원료의약품\n\n합성원료\n\n바이오\n\nPrev\nNext\nStop\n\n                                    삼전순약 해외 협력사 안내\n\n \n\n     ﻿\n\n    \n\n    \n\n    \n\n오늘 하루 표시하지 않습니다.\n삼전화학 (주)\n서울시 강남구 봉은사로 37길 7-7(논현동)\n사업자등록번호 : 211-81-68614\n\n전화 : 02-515-3081\n팩스 : 02-515-4066\n\n삼전순약공업 (주)\n경기도 평택시 산단로16번길 117(모곡동)\n사업자등록번호 : 125-81-15515\n\n전화 : 031-668-0700(내선번호 2233)\n팩스 : 031-668-5617\n\n개인정보관리책임자 : 최준석\n개인정보 처리지침\n\n통신판매업신고 : 제 2012-경기송탄-24호\n홈페이지 이용약관"
+  },
+  {
+   "kind": "nav",
+   "action": "click \"MSDS 검색\"",
+   "url": "http://www.samchun.com/kr/sub/product/msds.asp",
+   "t": 1795074823651,
+   "text": null
+  },
+  {
+   "kind": "screen",
+   "label": "2 MSDS 검색 화면(안내·이용 제한 문구)",
+   "url": "http://www.samchun.com/kr/sub/product/msds.asp",
+   "title": "SAMCHUN CHEMICALS | MSDS 검색",
+   "at": "2026-11-19T07:53:44.304Z",
+   "text": "bg\n유해화학물질 용도 등록\n로그인\n회원가입\n 카트\n세금계산서 발행\nKOR\nENG\n\n 전체서비스\n\n회사소개\n\n제품정보\n\n바이오\n\n중앙연구소\n\n맞춤서비스\n\n고객지원\n\n채용정보\n\n마이페이지\n\nLanguage\nProduct\n제품 검색\n기자재 검색\nMSDS 검색\n시험성적서 검색\n유해화학물질등 정보요약서\n신제품 소식\nMSDS 검색\n홈\n제품정보\nMSDS 검색\n\n삼전 MSDS는 GHS 기준에 의해 작성 되었으며, 사업장내 근로자 및 취급자가 쉽게 볼수 있는 장소, 화학물질을\n취급하는 장소에 비치하여 화학물질 취급시 안전사고 예방, 누출·화재 등에 대비한 비상 대책의 마련 등에 적극활용바랍니다.\n\n본 MSDS 자료는 내부배포 및 사용만을 위해 복사가 가능하며 본 MSDS 자료의 일부 또는 전부를 복제하여 판매하거나\n외부적 용도 사용을 위해 제 3자에게 판매 및 유출하는 행위는 저작권법에 의해 처벌받을 수 있음을 주의하시기 바랍니다.\n\n삼전의 MSDS는 내용이 이해하기 쉽고 정확하며 최신의 정보를 제공할 것을 약속드립니다.\n\n기타 MSDS 관련 문의사항은 담당부서로 연락주시기 바랍니다. (031-668-0700)\n\nCas Number\n제품명(영문)\n제품명(한글)\n포함\n시작\n일치\n종료\nSEARCH\nCas No\t제품명(영문)\t제품명(한글)\t국문\t영문\n100-00-5\t1-Chloro-4-nitrobenzene, 99.0%\tp-나이트로클로로벤젠...\t\t\n100-01-6\t4-Nitroaniline, 99.0%\tp-나이트로아닐린\t\t\n100-02-7\t4-Nitrophenol, 98.0% (T)\tp-나이트로페놀(p-NITROPHENOL)\t\t\n100-10-7\tp-Dimethylaminobenzaldehyde, 99.0%\tP-다이메틸아미노벤즈알데하이드\t\t\n100-21-0\tp- Phthalic acid(=Terephthalic acid)\t테레프탈산\t\t\n10022-31-8\tBarium nitrate\t질산바륨\t\t\n10022-68-1\tCadmium nitrate tetrahydrate\t카드뮴 질산 테트라수화물\t\t\n10025-69-1\tTin(II) chloride dihydrate\t아주석 염화물, 이수화물(STANNOUS CHLORIDE, DIHYDRATE)\t\t\n10025-69-1\tTin(II) chloride solution\t\t\t\n10025-70-4\tStrontium chloride hexahydrate, 98.5% (T)\t스트론튬 염화물, 헥사수화물(STRONTIUM CHLORIDE, HEXAHYDRATE)\t\t\n< 1 2 3 4 5 6 7 8 9 10 > >>\n삼전화학 (주)\n서울시 강남구 봉은사로 37길 7-7(논현동)\n사업자등록번호 : 211-81-68614\n\n전화 : 02-515-3081\n팩스 : 02-515-4066\n\n삼전순약공업 (주)\n경기도 평택시 산단로16번길 117(모곡동)\n사업자등록번호 : 125-81-15515\n\n전화 : 031-668-0700(내선번호 2233)\n팩스 : 031-668-5617\n\n개인정보관리책임자 : 최준석\n개인정보 처리지침\n\n통신판매업신고 : 제 2012-경기송탄-24호\n홈페이지 이용약관"
+  },
+  {
+   "kind": "nav",
+   "action": "조건 \"제품명(한글)\"·\"포함\", 검색어 \"염화나트륨\" → Enter",
+   "url": "http://www.samchun.com/kr/sub/product/msds.asp?",
+   "t": 1795074825259,
+   "text": null
+  },
+  {
+   "kind": "screen",
+   "label": "3 검색 결과",
+   "url": "http://www.samchun.com/kr/sub/product/msds.asp?",
+   "title": "SAMCHUN CHEMICALS | MSDS 검색",
+   "at": "2026-11-19T07:53:46.515Z",
+   "text": "bg\n유해화학물질 용도 등록\n로그인\n회원가입\n 카트\n세금계산서 발행\nKOR\nENG\n\n 전체서비스\n\n회사소개\n\n제품정보\n\n바이오\n\n중앙연구소\n\n맞춤서비스\n\n고객지원\n\n채용정보\n\n마이페이지\n\nLanguage\nProduct\n제품 검색\n기자재 검색\nMSDS 검색\n시험성적서 검색\n유해화학물질등 정보요약서\n신제품 소식\nMSDS 검색\n홈\n제품정보\nMSDS 검색\n\n삼전 MSDS는 GHS 기준에 의해 작성 되었으며, 사업장내 근로자 및 취급자가 쉽게 볼수 있는 장소, 화학물질을\n취급하는 장소에 비치하여 화학물질 취급시 안전사고 예방, 누출·화재 등에 대비한 비상 대책의 마련 등에 적극활용바랍니다.\n\n본 MSDS 자료는 내부배포 및 사용만을 위해 복사가 가능하며 본 MSDS 자료의 일부 또는 전부를 복제하여 판매하거나\n외부적 용도 사용을 위해 제 3자에게 판매 및 유출하는 행위는 저작권법에 의해 처벌받을 수 있음을 주의하시기 바랍니다.\n\n삼전의 MSDS는 내용이 이해하기 쉽고 정확하며 최신의 정보를 제공할 것을 약속드립니다.\n\n기타 MSDS 관련 문의사항은 담당부서로 연락주시기 바랍니다. (031-668-0700)\n\nCas Number\n제품명(영문)\n제품명(한글)\n포함\n시작\n일치\n종료\nSEARCH\nCas No\t제품명(영문)\t제품명(한글)\t국문\t영문\n7647-14-5\tSodium chloride, 99.5% (T)\t염화나트륨\t\t\n< 1 >\n삼전화학 (주)\n서울시 강남구 봉은사로 37길 7-7(논현동)\n사업자등록번호 : 211-81-68614\n\n전화 : 02-515-3081\n팩스 : 02-515-4066\n\n삼전순약공업 (주)\n경기도 평택시 산단로16번길 117(모곡동)\n사업자등록번호 : 125-81-15515\n\n전화 : 031-668-0700(내선번호 2233)\n팩스 : 031-668-5617\n\n개인정보관리책임자 : 최준석\n개인정보 처리지침\n\n통신판매업신고 : 제 2012-경기송탄-24호\n홈페이지 이용약관"
+  },
+  {
+   "kind": "screen",
+   "label": "3b 검색 결과 링크(접근성 트리)",
+   "url": "http://www.samchun.com/kr/sub/product/msds.asp?",
+   "title": "SAMCHUN CHEMICALS | MSDS 검색",
+   "at": "2026-11-19T07:53:46.544Z",
+   "text": "# note: interactive (clickable / focusable) elements only.\n- title: \"SAMCHUN CHEMICALS | MSDS 검색\" [url=http://www.samchun.com/kr/sub/product/msds.asp?]\n- banner:\n  - text: \"bg\"\n  - heading \"삼전순약공업\" [level=1]:\n    - link \"삼전순약공업\" [ref=e1]\n  - navigation:\n    - link \"유해화학물질 용도 등록\" [ref=e2]\n    - text: \"|\"\n    - link \"로그인\" [ref=e3]\n    - text: \"|\"\n    - link \"회원가입\" [ref=e4]\n    - text: \"|\"\n    - link \"카트\" [ref=e5]\n    - text: \"|\"\n    - link \"세금계산서 발행\" [ref=e6]\n    - text: \"|\"\n    - link \"KOR\" [ref=e7]\n    - text: \"|\"\n    - link \"ENG\" [ref=e8]\n    - link \"전체서비스\" [ref=e9]\n- navigation:\n  - link \"회사소개\" [ref=e10]\n  - link \"제품정보\" [ref=e11]\n  - link \"바이오\" [ref=e12]\n  - link \"중앙연구소\" [ref=e13]\n  - link \"맞춤서비스\" [ref=e14]\n  - link \"고객지원\" [ref=e15]\n  - link \"채용정보\" [ref=e16]\n  - link \"마이페이지\" [ref=e17]\n  - link \"Language\" [ref=e18]\n- navigation:\n  - heading \"Product\" [level=2]\n  - link \"제품 검색\" [ref=e19]\n  - link \"기자재 검색\" [ref=e20]\n  - link \"MSDS 검색\" [ref=e21]\n  - link \"시험성적서 검색\" [ref=e22]\n  - link \"유해화학물질등 정보요약서\" [ref=e23]\n  - link \"신제품 소식\" [ref=e24]\n- article:\n  - heading \"MSDS 검색\" [level=2]\n  - text: \"홈\\n\t\t\t>제품정보\\n\t\t\t>\\n\t\t\tMSDS 검색\"\n  - article:\n    - text: \"삼전 MSDS는 GHS 기준에 의해 작성 되었으며, 사업장내 근로자 및 취급자가 쉽게 볼수 있는 장소, 화학물질을  \\n\t\t\t\t취급하는 장소에 비치하여 화학물질 취급시 안전사고 예방, 누출·화재 등에 대비한 비상 대책의 마련 등에 적극활용바랍니다.\\n\t\t\t\\n\t\t\t\\n\t\t\t\t본 MSDS 자료는…[+241 chars]\"\n    - article:\n      - combobox \"제품명(한글)\" [ref=e25]:\n        - option \"Cas Number\" value=\"CASNumber\"\n        - option \"제품명(영문)\" value=\"EngName\"\n        - option \"제품명(한글)\" (selected) value=\"KorName\"\n      - combobox \"포함\" [ref=e26]:\n        - option \"포함\" (selected) value=\"i\"\n        - option \"시작\" value=\"s\"\n        - option \"일치\" value=\"e\"\n        - option \"종료\" value=\"n\"\n      - textbox \"염화나트륨\" [ref=e27]\n      - link \"SEARCH\" [ref=e28]\n    - link [ref=e29]\n    - link [ref=e30]\n    - link [ref=e31]\n    - link [ref=e32]\n    - link [ref=e33]\n    - link [ref=e34]\n    - text: \"Cas No\\n\t\t\t 제품명(영문)\\n\t\t\t제품명(한글)\\n\t\t\t국문\\n\t\t\t 영문\\n\t\t\\n\t\t\\n\t\t\t\t\\n\t\t\t\t\t 7647-14-5\\n\t\t\t\t\t Sodium chloride, 99.5% (T)\\n\t\t\t\t\t염화나트륨\"\n    - link \"pdf\" [ref=e35]\n    - link \"pdf\" [ref=e36]\n    - link \"<\" [ref=e37]\n    - link \"1\" [ref=e38]\n    - link \">\" [ref=e39]\n- contentinfo:\n  - heading \"삼전화학 (주)\" [level=2]\n  - text: \"서울시 강남구 봉은사로 37길 7-7(논현동)\\n\t\t사업자등록번호 : 211-81-68614\\n\t\\n\t\\n\t\t 전화 : 02-515-3081\\n\t\t 팩스 :  02-515-4066\"\n  - heading \"삼전순약공업 (주)\" [level=2]\n  - text: \"경기도 평택시 산단로16번길 117(모곡동)\\n\t\t사업자등록번호 : 125-81-15515\\n\t\\n\t\\n\t\t 전화 : 031-668-0700(내선번호 2233)\\n\t\t팩스 :  031-668-5617\\n\t\\n\t 개인정보관리책임자 : 최준석\"\n  - link \"개인정보 처리지침\" [ref=e40]\n  - text: \"통신판매업신고 : 제 2012-경기송탄-24호\"\n  - link \"홈페이지 이용약관\" [ref=e41]"
+  }
+ ],
+ "errors": [],
+ "notes": [
+  "PDF 링크(처음 12개): pdf -> /upload/pdf/7647145(99.5percent).pdf | pdf -> /upload/epdf/e7647145(99.5퍼센트).pdf",
+  "알림창: 없음"
+ ],
+ "supplier": "samchun",
+ "exit_code": 0,
+ "script": "scripts/walkthroughs/samchun.js"
+}

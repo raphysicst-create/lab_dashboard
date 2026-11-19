@@ -1,0 +1,73 @@
+{
+ "steps": [
+  {
+   "kind": "nav",
+   "action": "open https://www.daejungchem.co.kr/",
+   "url": "https://www.daejungchem.co.kr/",
+   "t": 1795074348943,
+   "text": null
+  },
+  {
+   "kind": "screen",
+   "label": "1 대정화금 첫 화면",
+   "url": "https://www.daejungchem.co.kr/",
+   "title": "대정화금 - 환경을 먼저 생각합니다. 내일의 희망이 있습니다.",
+   "at": "2026-11-19T07:45:51.264Z",
+   "text": "기업정보\n \n제품소개\n \nIR/PR\n \n윤리경영\n \n고객지원\nKOR\nENG\n마이페이지\n▲     카카오톡상담하기\n카카오톡상담\n이름\t\n연락처\t\n010\n011\n016\n017\n018\n019\n\t\n\t개인정보처리방침 \t\n문의하기\n\n   \n \n COA\n MSDS\n홍보 PROMOTION\n공지사항 NOTICE\n제 40기 결산 공고\n제 40기 사업보고서\n제 40기 감사보고서\n제 39기 결산 공고\n제 39기 사업보고서\n이용약관 | 개인정보 처리방침\n\n\n대정화금(주)\t대표이사 : 송영준\t주소 : 경기도 시흥시 서해안로 186\n영업(견적,발주) 문의\t: 유선(031-488-8822~8)\t이메일(daejung@daejung.kr)\t팩스(031-433-6117)\n경영(대관,인사,IR) 문의\t: 유선(031-363-2246)\t이메일(insa@daejung.kr)\t팩스(031-363-2294)\nCopyright © 대정화금(주). All rights reserved.\n\n\n\n오늘하루 창 열지 않기\t[닫기]\n\n\n\n오늘하루 창 열지 않기\t[닫기]\n\n\n\n오늘하루 창 열지 않기\t[닫기]\n\n\n\n오늘하루 창 열지 않기\t[닫기]"
+  },
+  {
+   "kind": "nav",
+   "action": "\"MSDS\" 탭 칸에 CAS \"7647-14-5\"(염화 나트륨) 입력 → \"Search\" 클릭",
+   "url": "https://www.daejungchem.co.kr/02_product/search/?TestType=ko&cNav=7&S_STR1=7647-14-5",
+   "t": 1795074351688,
+   "text": null
+  },
+  {
+   "kind": "screen",
+   "label": "2 (M)SDS 검색 결과",
+   "url": "https://www.daejungchem.co.kr/02_product/search/?TestType=ko&cNav=7&S_STR1=7647-14-5",
+   "title": "대정화금 - 환경을 먼저 생각합니다. 내일의 희망이 있습니다.",
+   "at": "2026-11-19T07:45:54.648Z",
+   "text": " \n▲     카카오톡상담하기\n카카오톡상담\n이름\t\n연락처\t\n010\n011\n016\n017\n018\n019\n\t\n\t개인정보처리방침 \t\n문의하기\n\n기업정보\n \n제품소개\n \nIR/PR\n \n윤리경영\n \n고객지원\nKOR\nENG\n마이페이지\nKOR\nENG\n마이페이지\n제품소개\n제품검색 (M)SDS 시험성적서 시약정보요약서\n(M)SDS\n대정화금에서 취급하는 제품의 MSDS입니다\n통합검색\nSEARCH\n\nTOTAL (30)  |  DAEJUNG (20)  |  JUNSEI (5)  |  KANTO (2)  |  WAKO (3)\n\nMaker\tCAS#\tCatalog#\tProduct Name\tGrade\tPacking\tDocuments\tPrice\tStock\tCart\n\t7647-14-5\t7551-3700\t0.1mol Sodium chloride standard solution(0.1N)\tS/T\nStandard Solution (표준용액)\t1L\t\nSDS\nCoA\n\t10,600\t10 +\t \n\t7647-14-5\t7551-3705\t0.1mol Sodium chloride standard solution(0.1N)\tS/T\nStandard Solution (표준용액)\t500ml\t\nSDS\nCoA\n\t6,900\t10 +\t \n\t7647-14-5\t95124S8030\t0.1mol Sodium chloride standard solution(0.1N) 98%+\t\n\t500ml\t\n제조사 홈페이지 ▶\n\t-\tNO\t \n\t7647-14-5\t7726-1400\t1%-Sodium chloride solution 1%\tCP\nChemical Pure (화학용)\t1L\t\nSDS\nCoA\n\t10,000\t10 +\t \n\t7647-14-5\t7727-1400\t2%-Sodium chloride solution 2%\tCP\nChemical Pure (화학용)\t1L\t\nSDS\nCoA\n\t10,000\t10 +\t \n\t7647-14-5\t7550-1400\t3%-Sodium chloride solution 3%\tCP\nChemical Pure (화학용)\t1L\t\nSDS\nCoA\n\t10,000\t50 +\t \n\t7647-14-5\t7728-1400\t4%-Sodium chloride solution 4%\tCP\nChemical Pure (화학용)\t1L\t\nSDS\nCoA\n\t10,000\t10 -\t \n\t7647-14-5\t7549-1400\t5% Sodium chloride solution 5%\tCP\nChemical Pure (화학용)\t1L\t\nSDS\nCoA\n\t10,000\t50 +\t \n\t7647-14-5\t2546-2240\tChloride ion standard solution, 1,000ppm\tAAS\nAtomic Absorption Spectrochemical Analysis (원자흡광분석용)\t100ml\t\nSDS\nCoA\n\t20,000\t10 -\t \n\t7647-14-5\t7548-1100\tSodium chloride 99.5%\tBio\nBiochemistry, Biotechnology (생화학용)\t1kg\t\nSDS\nCoA\n\t22,500\t10 +\t \n1 2 3  \nTOP\n\n대정화금(주)  대표이사 : 송영준  |  주소 : 경기도 시흥시 서해안로 186\n\n\n영업(견적,발주) 문의\t: 유선(031-488-8822~8)\t  이메일(daejung@daejung.kr)\t  팩스(031-433-6117)\n경영(대관,인사,IR) 문의\t: 유선(031-363-2246)\t  이메일(insa@daejung.kr)\t  팩스(031-363-2294)\n\nCopyright © 대정화금(주). All Rights Reserved."
+  },
+  {
+   "kind": "nav",
+   "action": "결과 위 \"DAEJUNG\" 클릭(대정 제조 제품만)",
+   "url": "https://www.daejungchem.co.kr/02_product/search/?S_KINDS2=&cNav=7&S_STR1=7647-14-5&PRO_NAME=7647-14-5&PRO_CAS=7647-14-5&PRO_CATALOG=7647-14-5&cNav=7&S_MAKER=RC5K&",
+   "t": 1795074354648,
+   "text": null
+  },
+  {
+   "kind": "screen",
+   "label": "3 DAEJUNG 제품만",
+   "url": "https://www.daejungchem.co.kr/02_product/search/?S_KINDS2=&cNav=7&S_STR1=7647-14-5&PRO_NAME=7647-14-5&PRO_CAS=7647-14-5&PRO_CATALOG=7647-14-5&cNav=7&S_MAKER=RC5K&",
+   "title": "대정화금 - 환경을 먼저 생각합니다. 내일의 희망이 있습니다.",
+   "at": "2026-11-19T07:45:57.204Z",
+   "text": " \n▲     카카오톡상담하기\n카카오톡상담\n이름\t\n연락처\t\n010\n011\n016\n017\n018\n019\n\t\n\t개인정보처리방침 \t\n문의하기\n\n기업정보\n \n제품소개\n \nIR/PR\n \n윤리경영\n \n고객지원\nKOR\nENG\n마이페이지\nKOR\nENG\n마이페이지\n제품소개\n제품검색 (M)SDS 시험성적서 시약정보요약서\n(M)SDS\n대정화금에서 취급하는 제품의 MSDS입니다\n통합검색\nSEARCH\n\nTOTAL (30)  |  DAEJUNG (20)  |  JUNSEI (5)  |  KANTO (2)  |  WAKO (3)\n\nMaker\tCAS#\tCatalog#\tProduct Name\tGrade\tPacking\tDocuments\tPrice\tStock\tCart\n\t7647-14-5\t7551-3700\t0.1mol Sodium chloride standard solution(0.1N)\tS/T\nStandard Solution (표준용액)\t1L\t\nSDS\nCoA\n\t10,600\t10 +\t \n\t7647-14-5\t7551-3705\t0.1mol Sodium chloride standard solution(0.1N)\tS/T\nStandard Solution (표준용액)\t500ml\t\nSDS\nCoA\n\t6,900\t10 +\t \n\t7647-14-5\t7726-1400\t1%-Sodium chloride solution 1%\tCP\nChemical Pure (화학용)\t1L\t\nSDS\nCoA\n\t10,000\t10 +\t \n\t7647-14-5\t7727-1400\t2%-Sodium chloride solution 2%\tCP\nChemical Pure (화학용)\t1L\t\nSDS\nCoA\n\t10,000\t10 +\t \n\t7647-14-5\t7550-1400\t3%-Sodium chloride solution 3%\tCP\nChemical Pure (화학용)\t1L\t\nSDS\nCoA\n\t10,000\t50 +\t \n\t7647-14-5\t7728-1400\t4%-Sodium chloride solution 4%\tCP\nChemical Pure (화학용)\t1L\t\nSDS\nCoA\n\t10,000\t10 -\t \n\t7647-14-5\t7549-1400\t5% Sodium chloride solution 5%\tCP\nChemical Pure (화학용)\t1L\t\nSDS\nCoA\n\t10,000\t50 +\t \n\t7647-14-5\t2546-2240\tChloride ion standard solution, 1,000ppm\tAAS\nAtomic Absorption Spectrochemical Analysis (원자흡광분석용)\t100ml\t\nSDS\nCoA\n\t20,000\t10 -\t \n\t7647-14-5\t7548-1100\tSodium chloride 99.5%\tBio\nBiochemistry, Biotechnology (생화학용)\t1kg\t\nSDS\nCoA\n\t22,500\t10 +\t \n\t7647-14-5\t7548-1105\tSodium chloride 99.5%\tBio\nBiochemistry, Biotechnology (생화학용)\t500g\t\nSDS\nCoA\n\t13,800\t10 +\t \n1 2  \nTOP\n\n대정화금(주)  대표이사 : 송영준  |  주소 : 경기도 시흥시 서해안로 186\n\n\n영업(견적,발주) 문의\t: 유선(031-488-8822~8)\t  이메일(daejung@daejung.kr)\t  팩스(031-433-6117)\n경영(대관,인사,IR) 문의\t: 유선(031-363-2246)\t  이메일(insa@daejung.kr)\t  팩스(031-363-2294)\n\nCopyright © 대정화금(주). All Rights Reserved."
+  },
+  {
+   "kind": "nav",
+   "action": "\"Sodium chloride\" 줄의 \"SDS\" 클릭 → 팝업",
+   "url": "https://www.daejungchem.co.kr/02_product/search/?S_KINDS2=&cNav=7&S_STR1=7647-14-5&PRO_NAME=7647-14-5&PRO_CAS=7647-14-5&PRO_CATALOG=7647-14-5&cNav=7&S_MAKER=RC5K&",
+   "t": 1795074357213,
+   "text": null
+  },
+  {
+   "kind": "screen",
+   "label": "4 SDS 누른 뒤 화면",
+   "url": "https://www.daejungchem.co.kr/02_product/search/?S_KINDS2=&cNav=7&S_STR1=7647-14-5&PRO_NAME=7647-14-5&PRO_CAS=7647-14-5&PRO_CATALOG=7647-14-5&cNav=7&S_MAKER=RC5K&",
+   "title": "대정화금 - 환경을 먼저 생각합니다. 내일의 희망이 있습니다.",
+   "at": "2026-11-19T07:46:09.731Z",
+   "text": " \n▲     카카오톡상담하기\n카카오톡상담\n이름\t\n연락처\t\n010\n011\n016\n017\n018\n019\n\t\n\t개인정보처리방침 \t\n문의하기\n\n기업정보\n \n제품소개\n \nIR/PR\n \n윤리경영\n \n고객지원\nKOR\nENG\n마이페이지\nKOR\nENG\n마이페이지\n제품소개\n제품검색 (M)SDS 시험성적서 시약정보요약서\n(M)SDS\n대정화금에서 취급하는 제품의 MSDS입니다\n통합검색\nSEARCH\n\nTOTAL (30)  |  DAEJUNG (20)  |  JUNSEI (5)  |  KANTO (2)  |  WAKO (3)\n\nMaker\tCAS#\tCatalog#\tProduct Name\tGrade\tPacking\tDocuments\tPrice\tStock\tCart\n\t7647-14-5\t7551-3700\t0.1mol Sodium chloride standard solution(0.1N)\tS/T\nStandard Solution (표준용액)\t1L\t\nSDS\nCoA\n\t10,600\t10 +\t \n\t7647-14-5\t7551-3705\t0.1mol Sodium chloride standard solution(0.1N)\tS/T\nStandard Solution (표준용액)\t500ml\t\nSDS\nCoA\n\t6,900\t10 +\t \n\t7647-14-5\t7726-1400\t1%-Sodium chloride solution 1%\tCP\nChemical Pure (화학용)\t1L\t\nSDS\nCoA\n\t10,000\t10 +\t \n\t7647-14-5\t7727-1400\t2%-Sodium chloride solution 2%\tCP\nChemical Pure (화학용)\t1L\t\nSDS\nCoA\n\t10,000\t10 +\t \n\t7647-14-5\t7550-1400\t3%-Sodium chloride solution 3%\tCP\nChemical Pure (화학용)\t1L\t\nSDS\nCoA\n\t10,000\t50 +\t \n\t7647-14-5\t7728-1400\t4%-Sodium chloride solution 4%\tCP\nChemical Pure (화학용)\t1L\t\nSDS\nCoA\n\t10,000\t10 -\t \n\t7647-14-5\t7549-1400\t5% Sodium chloride solution 5%\tCP\nChemical Pure (화학용)\t1L\t\nSDS\nCoA\n\t10,000\t50 +\t \n\t7647-14-5\t2546-2240\tChloride ion standard solution, 1,000ppm\tAAS\nAtomic Absorption Spectrochemical Analysis (원자흡광분석용)\t100ml\t\nSDS\nCoA\n\t20,000\t10 -\t \n\t7647-14-5\t7548-1100\tSodium chloride 99.5%\tBio\nBiochemistry, Biotechnology (생화학용)\t1kg\t\nSDS\nCoA\n\t22,500\t10 +\t \n\t7647-14-5\t7548-1105\tSodium chloride 99.5%\tBio\nBiochemistry, Biotechnology (생화학용)\t500g\t\nSDS\nCoA\n\t13,800\t10 +\t \n1 2  \nTOP\n\n대정화금(주)  대표이사 : 송영준  |  주소 : 경기도 시흥시 서해안로 186\n\n\n영업(견적,발주) 문의\t: 유선(031-488-8822~8)\t  이메일(daejung@daejung.kr)\t  팩스(031-433-6117)\n경영(대관,인사,IR) 문의\t: 유선(031-363-2246)\t  이메일(insa@daejung.kr)\t  팩스(031-363-2294)\n\nCopyright © 대정화금(주). All Rights Reserved.\n\n파일다운로드\n\n\n해당 파일을 저장하시겠습니까?\n\nSodium chloride\n\n\n\n취소\n저장하기"
+  }
+ ],
+ "errors": [],
+ "notes": [
+  "고른 제품: Sodium chloride ",
+  "팝업 없음, 같은 창",
+  "알림창: 없음"
+ ],
+ "supplier": "daejung",
+ "exit_code": 0,
+ "script": "scripts/walkthroughs/daejung.js"
+}
