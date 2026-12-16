@@ -2,6 +2,13 @@
 
 기록 기준: 2026-11-05 (한국 시간). 이 파일은 대화에서 확정한 결정 사항과 마지막 확인 상태를 옮기기 위한 작업 문서입니다.
 
+## 2026-12-17 실험 허브 연결용 활동 주소와 목록 파일 (브랜치 `hub-manifest`, main 미병합·미배포)
+
+- 사용자 결정: 기존 프로젝트(lab_dashboard, 수행평가 아카이브, graph_apps, class_sims)를 새 실험 허브로 엮는다. 허브의 실험 단위는 이 사이트의 활동 하나(출판사별)다.
+- 활동 상세에 `#activity=<활동 ID>` 주소를 추가했다. 주소로 열기, 카드에서 열 때 주소 갱신, 닫을 때 주소 삭제, 같은 탭에서 주소 변경, 없는 ID 무시를 `scripts/verify_browser.cjs`에 추가했다. 제품 화면 구성은 바꾸지 않았다.
+- `site/dist/hub-manifest.json`(1,276개, 성취기준 연결 1,235개·미확인 41개)과 생성·검사 도구 `scripts/build_hub_manifest.py`, `scripts/verify_hub_manifest.py`를 추가했다.
+- 이 작업 환경에서 통과: `verify_browser.cjs`, `verify_chemicals.cjs`, `verify_cabinets.cjs`, `verify_optional_loading.cjs`, `verify_independent_figures.cjs`, `verify_procedure_release.cjs`(로컬 서버 대상), `build_procedures.py --check`, `verify_hub_manifest.py`. 로컬 원자료가 필요한 `verify_core.mjs`, `verify_chemicals.py`, `verify_integrated_application.py`, `verify_achievement_application.py`는 원자료가 없어 실행하지 못했다(변경 전 main에서도 같은 이유로 실패). 원자료가 있는 PC에서 다시 확인한다.
+
 ## 2026-11-05 저장소 삭제 후 같은 이름으로 재생성
 
 - 사용자 요청에 따라 기존 `raphysicst-create/lab_dashboard` 저장소를 삭제하고 같은 이름으로 새로 생성했다. 삭제는 자동 승인 검토에서 차단되어 사용자가 브라우저에서 직접 완료했으며, 이후 API에서 HTTP 404를 확인했다.

@@ -40,6 +40,12 @@ HTML, CSS, JavaScript와 JSON으로 구성한 정적 웹사이트입니다. 실�
 
 같은 조건에서 이전 방식과 각 30회 비교한 결과, 첫 활동 화면 준비 시간은 모든 비교에서 개선됐습니다. 초기 압축 전송량은 178,953 B에서 154,337 B로 13.8%, 요청 수는 11개에서 6개로 줄었습니다. 상세 조건과 60회 원시 결과는 [선택 로딩 성능 보고서](output/validation/optional-performance-20260923/README.md)에 있습니다.
 
+## 실험 허브 연결
+
+- **활동 주소**: 사이트 주소 뒤에 `#activity=<활동 ID>`를 붙이면 해당 활동 상세가 바로 열립니다(예: `https://raphysicst-create.github.io/lab_dashboard/#activity=activity_0001`). 상세를 열면 주소가 이 형식으로 바뀌고, 닫으면 지워집니다. 뒤로 가기 기록은 늘리지 않습니다. 없는 활동 ID는 열지 않고 주소에서 지웁니다.
+- **허브 목록 파일**: `site/dist/hub-manifest.json`은 실험 허브가 읽는 활동 목록입니다. 활동 ID·제목·학교급·학년·단원·출판사·성취기준 코드·실험 기자재·실험 준비물·활동 주소만 담습니다. 공개 데이터(`activities.json`, `achievements.json`)에서 만들며 로컬 원자료가 필요 없습니다. 미확인 목록(`null`)과 확인된 빈 목록(`[]`)을 그대로 구분하고, 연결된 성취기준이 없으면 `standards`를 `null`로 둡니다. 제품 화면에는 아무것도 추가하지 않습니다.
+- 공개 데이터를 바꾼 뒤에는 목록 파일을 다시 만들고 검사합니다. `verify_hub_manifest.py`는 목록 파일이 현재 공개 데이터와 다르면 실패합니다.
+
 ## 데이터 원칙
 
 1. `science_experiment_supplies.json` 원본은 변경하지 않습니다. 중학교 862행과 기자재·준비물 분류를 보존하고 고1 415행을 추출했으며, 사용자 요청으로 통합과학2 부록 1행을 제외해 현재 통합·공개 데이터는 1,276행(중학교 862·고1 414)입니다. 후속 성취기준 반영 전 통합본과 원문 값도 별도로 보존합니다. 통합 입력은 `outputs/extraction/combined-20260922/science_experiment_supplies_combined.json`입니다.
@@ -62,6 +68,8 @@ python -m http.server 4173 --bind 127.0.0.1 --directory site/dist
 
 ```powershell
 python scripts/build_data.py
+python scripts/build_hub_manifest.py
+python scripts/verify_hub_manifest.py
 python scripts/verify_integrated_application.py
 node scripts/verify_core.mjs
 node scripts/verify_browser.cjs

@@ -471,6 +471,31 @@ function showActivity(id) {
   });
   $('dialog-content').replaceChildren(list, ...materials, activityProcedureSection(id), activityChemicalSection(activity));
   if (!$('activity-dialog').open) $('activity-dialog').showModal();
+  setActivityHash(id);
+}
+
+// 활동 주소: #activity=<활동 ID>. 실험 허브 등 바깥에서 특정 활동 상세를 바로 연다.
+// 주소 변경은 replaceState로만 해서 뒤로 가기 기록을 늘리지 않는다.
+const ACTIVITY_HASH = 'activity=';
+
+function activityIdFromHash() {
+  const hash = location.hash.slice(1);
+  if (!hash.startsWith(ACTIVITY_HASH)) return null;
+  try { return decodeURIComponent(hash.slice(ACTIVITY_HASH.length)); } catch { return null; }
+}
+
+function setActivityHash(id) {
+  if ((activityIdFromHash() ?? null) === (id ?? null)) return;
+  const url = new URL(location.href);
+  url.hash = id ? ACTIVITY_HASH + encodeURIComponent(id) : '';
+  history.replaceState(history.state, '', url);
+}
+
+function openActivityFromHash() {
+  const id = activityIdFromHash();
+  if (id == null) return;
+  if (state.activities.some(a => a.id === id)) showActivity(id);
+  else setActivityHash(null);
 }
 
 function setupFilterDisclosure() {
@@ -504,6 +529,8 @@ function bindEvents() {
   $('reset-filters').addEventListener('click', resetFilters);
   $('load-more').addEventListener('click', () => { state.limit += PAGE_SIZE; renderResults(); });
   $('close-dialog').addEventListener('click', () => $('activity-dialog').close());
+  $('activity-dialog').addEventListener('close', () => setActivityHash(null));
+  window.addEventListener('hashchange', openActivityFromHash);
   $('activity-dialog').addEventListener('click', event => {
     if (event.target === $('activity-dialog')) {
       const r = $('activity-dialog').getBoundingClientRect();
@@ -531,6 +558,7 @@ async function start() {
     state.preferences = readPreferences();
     populateFilters(); applyPreferences(); bindEvents(); updateResults();
     $('load-status').hidden = true;
+    openActivityFromHash();
   } catch (error) {
     console.error(error);
     $('load-status').replaceChildren(element('p', '활동을 불러오지 못했습니다. 연결 상태를 확인한 후 다시 시도하세요.'), action('다시 불러오기', () => location.reload()));
